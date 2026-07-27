@@ -1,0 +1,26 @@
+{
+  "name": "tkw_2551050157_nguyen",
+  "version": "1.0.0",
+  "description": "Phần mềm SaaS quản lý công việc nhóm",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trungnguyen0703/tkw_2551050157_nguyen.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/trungnguyen0703/tkw_2551050157_nguyen/issues"
+  },
+  "homepage": "https://github.com/trungnguyen0703/tkw_2551050157_nguyen#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  }
+}
