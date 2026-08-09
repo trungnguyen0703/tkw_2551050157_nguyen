@@ -1,144 +1,387 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>TeamFlow — Phần mềm quản lý công việc nhóm</title>
-  <meta name="description" content="TeamFlow giúp các nhóm làm việc giao việc trực quan, theo dõi tiến độ dự án và quản lý deadline ngay trên một nền tảng." />
+    <title>TeamFlow</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
 
-  <!-- Tailwind Play CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#eef7f3',
-              100: '#d9efe5',
-              500: '#1a8a6f',
-              600: '#14705a',
-              700: '#0f5a49',
-              900: '#0b3d31',
-            },
-            ink: '#12211d',
-            muted: '#5c6f69',
-            line: '#dfe6e2',
-            surface: '#fff',
-            'surface-alt': '#f5f8f6',
-          },
-          fontFamily: {
-            display: ['"Be Vietnam Pro"', 'sans-serif'],
-            body: ['"Inter"', 'sans-serif'],
-          },
-          borderRadius: {
-            card: '.875rem',
-            pill: '999px',
-          }
-        }
-      }
-    }
-  </script>
+    <link rel="stylesheet" href="./dist/output.css">
 </head>
 
-<body class="bg-surface text-ink font-body">
+<body id="top">
 
-  <!-- NAVBAR -->
-  <header class="sticky top-0 z-40 border-b border-line bg-white/85 backdrop-blur-md">
-    <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
-      <a href="./index.html" class="flex items-center gap-2.5">
-        <span class="grid h-9 w-9 place-items-center rounded-lg bg-brand-600 font-display text-lg font-extrabold text-white">T</span>
-        <span class="font-display text-xl font-extrabold">TeamFlow</span>
-      </a>
+<a href="#main">Bỏ qua đến nội dung chính</a>
 
-      <ul class="hidden items-center gap-8 text-sm font-medium lg:flex">
-        <li><a href="#tinh-nang" class="hover:text-brand-600">Tính năng</a></li>
-        <li><a href="#cach-hoat-dong" class="hover:text-brand-600">Cách hoạt động</a></li>
-        <li><a href="#bang-gia" class="hover:text-brand-600">Bảng giá</a></li>
-        <li><a href="#cau-hoi" class="hover:text-brand-600">Câu hỏi</a></li>
-      </ul>
+<!-- 1. NAVBAR -->
+<header>
+    <nav
+        class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4"
+        aria-label="Điều hướng chính"
+    >
+        <a href="./index.html" class="flex items-center gap-2.5">
+            <span class="grid h-9 w-9 place-items-center rounded-lg bg-brand-600 font-display text-lg font-extrabold text-white">
+                T
+            </span>
+            <span class="font-display text-xl font-extrabold">
+                TeamFlow
+            </span>
+        </a>
 
-      <a href="#cta" class="hidden lg:inline-flex items-center justify-center rounded-pill bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-brand-700 transition">Dùng thử 30 ngày</a>
+        <ul class="hidden items-center gap-8 text-sm font-medium lg:flex">
+            <li><a href="#tinh-nang" class="hover:text-brand-600">Tính năng</a></li>
+            <li><a href="#cach-hoat-dong" class="hover:text-brand-600">Cách hoạt động</a></li>
+            <li><a href="#bang-gia" class="hover:text-brand-600">Bảng giá</a></li>
+            <li><a href="#cau-hoi" class="hover:text-brand-600">Câu hỏi</a></li>
+        </ul>
+
+        <a href="#cta" class="btn btn-primary hidden lg:inline-flex">
+            Dùng thử 30 ngày
+        </a>
     </nav>
-  </header>
+</header>
 
-  <main id="main">
-    <!-- HERO SECTION -->
-    <section class="mx-auto max-w-6xl px-5 py-16 lg:py-28 grid items-center gap-14 lg:grid-cols-2 lg:gap-16">
-      <div>
-        <p class="font-display text-xs font-semibold uppercase tracking-[0.18em] text-brand-600">Dành cho đội ngũ làm việc hiện đại</p>
-        <h1 class="mt-4 text-4xl font-extrabold leading-[1.1] sm:text-5xl lg:text-6xl font-display">
-          Giao việc rõ ràng.<br />
-          Tiến độ trôi chảy.
-        </h1>
-        <p class="mt-6 max-w-lg text-lg text-muted">
-          TeamFlow thay thế bảng trắng và nhóm chat rời rạc bằng không gian quản lý công việc tập trung. Nắm bắt deadline và hiệu suất nhóm theo thời gian thực.
+<main id="main">
+
+<!-- 2. HERO -->
+<section
+    class="section grid items-center gap-14 lg:grid-cols-2 lg:gap-16"
+    aria-labelledby="hero-title"
+>
+    <div>
+        <p class="font-display text-xs font-semibold uppercase tracking-[0.18em] text-brand-600">
+            Dành cho đội ngũ làm việc hiện đại
         </p>
+
+        <h1
+            id="hero-title"
+            class="mt-4 font-display text-4xl font-extrabold leading-[1.1] sm:text-5xl lg:text-6xl"
+        >
+            Giao việc rõ ràng.<br>
+            Tiến độ trôi chảy.
+        </h1>
+
+        <p class="mt-6 max-w-lg text-lg text-muted">
+            TeamFlow thay thế bảng trắng và nhóm chat rời rạc
+            bằng không gian quản lý công việc tập trung.
+            Nắm bắt deadline và hiệu suất nhóm theo thời gian thực.
+        </p>
+
         <div class="mt-8 flex flex-wrap gap-3">
-          <a href="#cta" class="inline-flex items-center justify-center rounded-pill bg-brand-600 px-7 py-3.5 text-base font-semibold text-white hover:bg-brand-700 transition">Dùng thử 30 ngày</a>
-          <a href="#cach-hoat-dong" class="inline-flex items-center justify-center rounded-pill border border-line px-7 py-3.5 text-base font-semibold text-ink hover:bg-surface-alt transition">Xem cách hoạt động</a>
-        </div>
-      </div>
+            <a href="#cta" class="btn btn-primary">
+                Dùng thử 30 ngày
+            </a>
 
-      <!-- Thẻ Ticket minh họa -->
-      <div class="mx-auto max-w-sm rounded-card border border-line bg-surface p-6 shadow-xl w-full">
+            <a
+                href="#cach-hoat-dong"
+                class="btn border border-line text-ink hover:bg-surface"
+            >
+                Xem cách hoạt động
+            </a>
+        </div>
+    </div>
+
+    <div class="mx-auto w-full max-w-sm rounded-card border border-line bg-surface p-6 shadow-xl">
         <div class="flex items-start justify-between">
-          <div>
-            <p class="text-xs font-semibold uppercase tracking-widest text-muted">Nhiệm vụ</p>
-            <p class="font-display text-lg font-bold">TF-2026-089</p>
-          </div>
-          <span class="inline-flex items-center gap-1.5 rounded-pill bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700">Đang thực hiện</span>
+            <div>
+                <p class="text-xs font-semibold uppercase tracking-widest text-muted">
+                    Nhiệm vụ
+                </p>
+                <p class="font-display text-lg font-bold">
+                    TF-2026-089
+                </p>
+            </div>
+
+            <span class="rounded-pill bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700">
+                Đang thực hiện
+            </span>
         </div>
+
         <dl class="mt-6 space-y-3 border-t border-dashed border-line pt-5 text-sm">
-          <div class="flex justify-between"><dt class="text-muted">Người thực hiện</dt><dd class="font-medium">PHAN TRUNG NGUYEN</dd></div>
-          <div class="flex justify-between"><dt class="text-muted">Dự án</dt><dd class="font-medium">Thiết kế Website Q3</dd></div>
-          <div class="flex justify-between"><dt class="text-muted">Độ ưu tiên</dt><dd class="font-medium">Cao</dd></div>
-          <div class="flex justify-between"><dt class="text-muted">Hạn chót</dt><dd class="font-medium">10/08/2026</dd></div>
+            <div class="flex justify-between">
+                <dt class="text-muted">Người thực hiện</dt>
+                <dd class="font-medium">PHAN TRUNG NGUYEN</dd>
+            </div>
+
+            <div class="flex justify-between">
+                <dt class="text-muted">Dự án</dt>
+                <dd class="font-medium">Thiết kế Website Q3</dd>
+            </div>
+
+            <div class="flex justify-between">
+                <dt class="text-muted">Độ ưu tiên</dt>
+                <dd class="font-medium">Cao</dd>
+            </div>
+
+            <div class="flex justify-between">
+                <dt class="text-muted">Hạn chót</dt>
+                <dd class="font-medium">10/08/2026</dd>
+            </div>
         </dl>
+
         <div class="mt-5 flex items-end justify-between border-t border-dashed border-line pt-5">
-          <span class="text-sm text-muted">Tiến độ hoàn thành</span>
-          <span class="font-display text-2xl font-extrabold text-brand-600">75%</span>
+            <span class="text-sm text-muted">Tiến độ hoàn thành</span>
+            <strong class="font-display text-2xl font-extrabold text-brand-600">
+                75%
+            </strong>
         </div>
-      </div>
-    </section>
+    </div>
+</section>
 
-    <!-- TÍNH NĂNG -->
-    <section id="tinh-nang" class="mx-auto w-full max-w-6xl px-5 py-20 lg:py-28 border-t border-line" aria-labelledby="tinh-nang-title">
-      <div class="max-w-2xl">
-        <p class="font-display text-xs font-semibold uppercase tracking-[0.18em] text-brand-600">Tính năng</p>
-        <h2 id="tinh-nang-title" class="mt-4 text-3xl font-extrabold sm:text-4xl font-display">Đúng ba việc mà đội ngũ nào cũng cần mỗi ngày</h2>
-        <p class="mt-4 text-lg text-muted">Không có tính năng thừa. Giao việc nhanh, nắm bắt tiến độ và kiểm soát hạn chót mượt mà.</p>
-      </div>
-      
-      <ul class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <li class="rounded-card border border-line bg-surface p-6">
-          <div class="grid h-11 w-11 place-items-center rounded-lg bg-brand-50 text-brand-600 mb-4 font-bold text-lg">✓</div>
-          <h3 class="font-display text-lg font-bold">Giao việc và phân quyền</h3>
-          <p class="mt-2 text-sm text-muted">Tạo nhiệm vụ, giao cho cá nhân hoặc nhóm, đính kèm tài liệu và thiết lập hạn chót chỉ trong vài cú click.</p>
-        </li>
-        <li class="rounded-card border border-line bg-surface p-6">
-          <div class="grid h-11 w-11 place-items-center rounded-lg bg-brand-50 text-brand-600 mb-4 font-bold text-lg">☷</div>
-          <h3 class="font-display text-lg font-bold">Bảng Kanban trực quan</h3>
-          <p class="mt-2 text-sm text-muted">Theo dõi toàn bộ trạng thái công việc từ Chưa bắt đầu, Đang làm cho đến Hoàn thành theo dạng kéo-thả linh hoạt.</p>
-        </li>
-        <li class="rounded-card border border-line bg-surface p-6">
-          <div class="grid h-11 w-11 place-items-center rounded-lg bg-brand-50 text-brand-600 mb-4 font-bold text-lg">⏱</div>
-          <h3 class="font-display text-lg font-bold">Quản lý thời gian & Deadline</h3>
-          <p class="mt-2 text-sm text-muted">Hệ thống tự động nhắc nhở lịch hẹn, cảnh báo công việc quá hạn giúp đội ngũ luôn chủ động tiến độ.</p>
-        </li>
-      </ul>
-    </section>
-  </main>
+<!-- 3. LOGO KHÁCH HÀNG -->
+<section class="section" aria-labelledby="khach-hang-title">
+    <h2 id="khach-hang-title">Được các đội ngũ hiện đại tin dùng</h2>
 
-  <!-- FOOTER -->
-  <footer class="border-t border-line bg-surface-alt py-12 text-center text-sm text-muted">
-    <p>© 2026 TeamFlow. Bài thực hành môn Thiết kế Web.</p>
-  </footer>
+    <ul>
+        <li>NovaTech</li>
+        <li>VietDesign</li>
+        <li>NextWork</li>
+        <li>SmartTeam</li>
+        <li>DigitalHub</li>
+    </ul>
+</section>
+
+<!-- 4. TÍNH NĂNG -->
+<section id="tinh-nang" class="section" aria-labelledby="tinh-nang-title">
+    <p>Tính năng</p>
+
+    <h2 id="tinh-nang-title">
+        Đúng ba việc mà đội ngũ nào cũng cần mỗi ngày
+    </h2>
+
+    <p>
+        Không có tính năng thừa.
+        Giao việc nhanh, nắm bắt tiến độ và kiểm soát hạn chót mượt mà.
+    </p>
+
+    <ul>
+        <li>
+            <h3>Giao việc và phân quyền</h3>
+            <p>
+                Tạo nhiệm vụ, giao cho cá nhân hoặc nhóm,
+                đính kèm tài liệu và thiết lập hạn chót chỉ trong vài cú click.
+            </p>
+        </li>
+
+        <li>
+            <h3>Bảng Kanban trực quan</h3>
+            <p>
+                Theo dõi toàn bộ trạng thái công việc từ
+                Chưa bắt đầu, Đang làm cho đến Hoàn thành.
+            </p>
+        </li>
+
+        <li>
+            <h3>Quản lý thời gian &amp; Deadline</h3>
+            <p>
+                Hệ thống tự động nhắc nhở lịch hẹn,
+                cảnh báo công việc quá hạn.
+            </p>
+        </li>
+    </ul>
+</section>
+
+<!-- 5. SỐ LIỆU -->
+<section class="section" aria-labelledby="so-lieu-title">
+    <p>Số liệu</p>
+
+    <h2 id="so-lieu-title">
+        TeamFlow giúp đội ngũ làm việc hiệu quả hơn
+    </h2>
+
+    <dl>
+        <div>
+            <dt>Đội ngũ sử dụng</dt>
+            <dd>500+</dd>
+        </div>
+        <div>
+            <dt>Nhiệm vụ hoàn thành</dt>
+            <dd>10.000+</dd>
+        </div>
+        <div>
+            <dt>Thời gian tiết kiệm</dt>
+            <dd>30%</dd>
+        </div>
+        <div>
+            <dt>Mức độ hài lòng</dt>
+            <dd>95%</dd>
+        </div>
+    </dl>
+</section>
+
+<!-- 6. CẢM NHẬN -->
+<section class="section" aria-labelledby="cam-nhan-title">
+    <p>Cảm nhận</p>
+
+    <h2 id="cam-nhan-title">
+        Đội ngũ nói gì về TeamFlow?
+    </h2>
+
+    <ul>
+        <li>
+            <blockquote>
+                TeamFlow giúp nhóm của chúng tôi biết chính xác
+                ai đang làm gì và deadline nào cần ưu tiên.
+            </blockquote>
+            <p>Nguyễn Minh Anh</p>
+            <p>Project Manager</p>
+        </li>
+
+        <li>
+            <blockquote>
+                Giao diện đơn giản, dễ sử dụng và đặc biệt tiện
+                khi theo dõi tiến độ của nhiều nhiệm vụ cùng lúc.
+            </blockquote>
+            <p>Trần Quốc Huy</p>
+            <p>Team Leader</p>
+        </li>
+
+        <li>
+            <blockquote>
+                Từ khi sử dụng TeamFlow, việc quản lý công việc
+                của nhóm trở nên rõ ràng và chủ động hơn.
+            </blockquote>
+            <p>Lê Hoàng Nam</p>
+            <p>Designer</p>
+        </li>
+    </ul>
+</section>
+
+<!-- 7. BẢNG GIÁ -->
+<section id="bang-gia" class="section" aria-labelledby="bang-gia-title">
+    <p>Bảng giá</p>
+
+    <h2 id="bang-gia-title">
+        Chọn gói phù hợp với đội ngũ
+    </h2>
+
+    <p>
+        Bắt đầu miễn phí và nâng cấp khi đội ngũ của bạn phát triển.
+    </p>
+
+    <ul>
+        <li>
+            <h3>Cá nhân</h3>
+            <p>Miễn phí</p>
+            <ul>
+                <li>Quản lý nhiệm vụ cá nhân</li>
+                <li>Kanban cơ bản</li>
+                <li>Nhắc nhở deadline</li>
+            </ul>
+            <a href="#cta">Bắt đầu ngay</a>
+        </li>
+
+        <li>
+            <h3>Đội nhóm</h3>
+            <p>199.000đ / tháng</p>
+            <ul>
+                <li>Không giới hạn nhiệm vụ</li>
+                <li>Phân quyền thành viên</li>
+                <li>Theo dõi tiến độ nhóm</li>
+            </ul>
+            <a href="#cta">Dùng thử 30 ngày</a>
+        </li>
+
+        <li>
+            <h3>Doanh nghiệp</h3>
+            <p>Liên hệ</p>
+            <ul>
+                <li>Quản lý nhiều đội nhóm</li>
+                <li>Báo cáo nâng cao</li>
+                <li>Hỗ trợ riêng</li>
+            </ul>
+            <a href="#cta">Liên hệ</a>
+        </li>
+    </ul>
+</section>
+
+<!-- 8. CÂU HỎI THƯỜNG GẶP -->
+<section id="cau-hoi" class="section" aria-labelledby="cau-hoi-title">
+    <p>Câu hỏi thường gặp</p>
+
+    <h2 id="cau-hoi-title">
+        Những câu hỏi bạn thường quan tâm
+    </h2>
+
+    <details>
+        <summary>TeamFlow có phù hợp với đội nhóm nhỏ không?</summary>
+        <p>
+            Có. TeamFlow được thiết kế để các đội nhóm nhỏ
+            có thể bắt đầu quản lý công việc một cách đơn giản.
+        </p>
+    </details>
+
+    <details>
+        <summary>Có thể dùng thử trước khi trả phí không?</summary>
+        <p>
+            Có. Bạn có thể dùng thử TeamFlow trong 30 ngày
+            trước khi quyết định nâng cấp.
+        </p>
+    </details>
+
+    <details>
+        <summary>TeamFlow có hỗ trợ quản lý deadline không?</summary>
+        <p>
+            Có. TeamFlow hỗ trợ thiết lập hạn chót và
+            nhắc nhở các công việc sắp đến hạn hoặc quá hạn.
+        </p>
+    </details>
+
+    <details>
+        <summary>Có thể quản lý nhiều thành viên không?</summary>
+        <p>
+            Có. Người quản lý có thể giao nhiệm vụ và
+            phân quyền cho từng thành viên trong đội.
+        </p>
+    </details>
+</section>
+
+<!-- 9. CTA -->
+<section id="cta" class="section" aria-labelledby="cta-title">
+    <h2 id="cta-title">
+        Sẵn sàng làm việc hiệu quả hơn?
+    </h2>
+
+    <p>
+        Bắt đầu sử dụng TeamFlow hôm nay và trải nghiệm
+        cách quản lý công việc rõ ràng, tập trung hơn.
+    </p>
+
+    <a href="#top" class="btn btn-primary">
+        Dùng thử 30 ngày
+    </a>
+</section>
+
+</main>
+
+<!-- 10. FOOTER -->
+<footer class="section" aria-labelledby="footer-title">
+    <h2 id="footer-title">TeamFlow</h2>
+
+    <p>
+        Giải pháp quản lý công việc cho đội ngũ hiện đại.
+    </p>
+
+    <nav aria-label="Điều hướng chân trang">
+        <ul>
+            <li><a href="#tinh-nang">Tính năng</a></li>
+            <li><a href="#bang-gia">Bảng giá</a></li>
+            <li><a href="#cau-hoi">Câu hỏi</a></li>
+            <li><a href="#cta">Dùng thử</a></li>
+        </ul>
+    </nav>
+
+    <p>
+        © 2026 TeamFlow. Bài thực hành môn Thiết kế Web.
+    </p>
+</footer>
 
 </body>
 </html>
