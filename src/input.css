@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    /* COLOR TOKENS */
+
+    --color-brand-50: #F0F9FF;
+    --color-brand-600: #0284C7;
+    --color-brand-700: #0369A1;
+
+    --color-accent-500: #10B981;
+
+    --color-ink: #0F172A;
+    --color-muted: #64748B;
+
+    --color-surface: #FFFFFF;
+    --color-line: #E2E8F0;
+
+    /* FONT TOKENS */
+
+    --font-display: "Inter", system-ui, sans-serif;
+    --font-body: "Inter", system-ui, sans-serif;
+
+    /* RADIUS TOKENS */
+
+    --radius-card: 0.75rem;
+    --radius-pill: 9999px;
+}
+
+@layer components {
+
+    .section {
+        @apply mx-auto w-full max-w-6xl px-5 py-20 lg:py-28;
+    }
+
+    .btn {
+        @apply inline-flex items-center justify-center gap-2 rounded-pill px-5 py-2.5 text-sm font-semibold transition-colors;
+    }
+
+    .btn-primary {
+        @apply bg-brand-600 text-white hover:bg-brand-700;
+    }
+
+    .btn-secondary {
+        @apply border border-line text-ink hover:bg-surface;
+    }
+}
