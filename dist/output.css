@@ -52,6 +52,7 @@
     --color-surface: #FFFFFF;
     --color-line: #E2E8F0;
     --font-display: "Inter", system-ui, sans-serif;
+    --font-body: "Inter", system-ui, sans-serif;
     --radius-card: 0.75rem;
     --radius-pill: 9999px;
   }
@@ -223,18 +224,6 @@
   .mt-3 {
     margin-top: calc(var(--spacing) * 3);
   }
-  .mt-4 {
-    margin-top: calc(var(--spacing) * 4);
-  }
-  .mt-5 {
-    margin-top: calc(var(--spacing) * 5);
-  }
-  .mt-6 {
-    margin-top: calc(var(--spacing) * 6);
-  }
-  .mt-8 {
-    margin-top: calc(var(--spacing) * 8);
-  }
   .mt-auto {
     margin-top: auto;
   }
@@ -253,9 +242,6 @@
   .h-6 {
     height: calc(var(--spacing) * 6);
   }
-  .h-9 {
-    height: calc(var(--spacing) * 9);
-  }
   .h-10 {
     height: calc(var(--spacing) * 10);
   }
@@ -270,9 +256,6 @@
   }
   .w-6 {
     width: calc(var(--spacing) * 6);
-  }
-  .w-9 {
-    width: calc(var(--spacing) * 9);
   }
   .w-10 {
     width: calc(var(--spacing) * 10);
@@ -340,9 +323,6 @@
   .gap-2 {
     gap: calc(var(--spacing) * 2);
   }
-  .gap-2\.5 {
-    gap: calc(var(--spacing) * 2.5);
-  }
   .gap-3 {
     gap: calc(var(--spacing) * 3);
   }
@@ -363,14 +343,6 @@
   }
   .gap-12 {
     gap: calc(var(--spacing) * 12);
-  }
-  .gap-14 {
-    gap: calc(var(--spacing) * 14);
-  }
-  :where(.space-y-3 > :not(:last-child)) {
-    --tw-space-y-reverse: 0;
-    margin-block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse));
-    margin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse)));
   }
   .gap-x-8 {
     column-gap: calc(var(--spacing) * 8);
@@ -438,9 +410,6 @@
   }
   .py-1 {
     padding-block: var(--spacing);
-  }
-  .py-4 {
-    padding-block: calc(var(--spacing) * 4);
   }
   .py-5 {
     padding-block: calc(var(--spacing) * 5);
@@ -521,10 +490,6 @@
   .font-semibold {
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
-  }
-  .tracking-\[0\.18em\] {
-    --tw-tracking: 0.18em;
-    letter-spacing: 0.18em;
   }
   .tracking-widest {
     --tw-tracking: var(--tracking-widest);
@@ -628,9 +593,6 @@
     .lg\:items-center {
       align-items: center;
     }
-    .lg\:gap-16 {
-      gap: calc(var(--spacing) * 16);
-    }
     :where(.lg\:divide-x > :not(:last-child)) {
       --tw-divide-x-reverse: 0;
       border-inline-style: var(--tw-border-style);
@@ -658,16 +620,23 @@
     }
   }
 }
+@layer base {
+  html {
+    font-family: var(--font-body);
+  }
+  body {
+    margin: 0px;
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+  }
+}
 @layer components {
   .section {
     margin-inline: auto;
     width: 100%;
     max-width: var(--container-6xl);
     padding-inline: calc(var(--spacing) * 5);
-    padding-block: calc(var(--spacing) * 20);
-    @media (width >= 64rem) {
-      padding-block: calc(var(--spacing) * 28);
-    }
+    padding-block: calc(var(--spacing) * 24);
   }
   .btn {
     display: inline-flex;
@@ -701,15 +670,10 @@
     color: var(--color-ink);
     &:hover {
       @media (hover: hover) {
-        background-color: var(--color-surface);
+        background-color: var(--color-brand-50);
       }
     }
   }
-}
-@property --tw-space-y-reverse {
-  syntax: "*";
-  inherits: false;
-  initial-value: 0;
 }
 @property --tw-border-style {
   syntax: "*";
@@ -801,7 +765,6 @@
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
-      --tw-space-y-reverse: 0;
       --tw-border-style: solid;
       --tw-leading: initial;
       --tw-font-weight: initial;

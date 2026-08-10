@@ -1,8 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="vi">
 
 <head>
+
     <meta charset="UTF-8">
+
     <meta
         name="viewport"
         content="width=device-width, initial-scale=1.0"
@@ -19,1340 +22,1265 @@
     >
 
     <link rel="stylesheet" href="./dist/output.css">
+
 </head>
 
-<body
-    id="top"
-    class="bg-white text-ink"
->
 
-    <!-- ==================== HEADER ==================== -->
+<body id="top">
 
-    <header class="border-b border-line">
 
-        <nav
-            class="mx-auto flex w-full max-w-6xl items-center justify-between gap-6 px-5 py-5"
-            aria-label="Điều hướng chính"
+<!-- HEADER -->
+
+<header class="border-b border-line">
+
+    <div
+        class="mx-auto flex w-full max-w-6xl items-center justify-between gap-6 px-5 py-5"
+    >
+
+        <div
+            class="font-display text-xl font-extrabold text-brand-600"
+        >
+            TeamFlow
+        </div>
+
+
+        <div
+            class="hidden items-center gap-8 text-sm font-medium lg:flex"
         >
 
-            <a
-                href="#top"
+            <span>Tính năng</span>
+
+            <span>Cách hoạt động</span>
+
+            <span>Bảng giá</span>
+
+            <span>Câu hỏi</span>
+
+        </div>
+
+
+        <button
+            type="button"
+            class="btn btn-primary hidden lg:inline-flex"
+        >
+            Dùng thử 30 ngày
+        </button>
+
+    </div>
+
+</header>
+
+
+<main>
+
+
+<!-- HERO -->
+
+<section
+    aria-labelledby="hero-title"
+    class="border-b border-line"
+>
+
+    <div
+        class="mx-auto grid w-full max-w-6xl gap-12 px-5 py-20 lg:grid-cols-2 lg:items-center lg:py-24"
+    >
+
+        <div class="flex flex-col gap-6">
+
+            <p
+                class="text-sm font-semibold uppercase tracking-widest text-brand-600"
+            >
+                Quản lý công việc thông minh
+            </p>
+
+
+            <h1
+                id="hero-title"
+                class="font-display text-4xl font-extrabold leading-[1.1] sm:text-5xl lg:text-6xl"
+            >
+                Giao việc rõ ràng.<br>
+                Tiến độ trôi chảy.
+            </h1>
+
+
+            <p class="max-w-lg text-lg text-muted">
+                TeamFlow thay thế bảng trắng và nhóm chat rời rạc
+                bằng không gian quản lý công việc tập trung.
+                Nắm bắt deadline và hiệu suất nhóm theo thời gian thực.
+            </p>
+
+
+            <div class="flex flex-wrap gap-3">
+
+                <button
+                    type="button"
+                    class="btn btn-primary"
+                >
+                    Dùng thử 30 ngày
+                </button>
+
+
+                <button
+                    type="button"
+                    class="btn border border-line text-ink hover:bg-surface"
+                >
+                    Xem cách hoạt động
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="mx-auto flex w-full max-w-sm flex-col gap-6 rounded-card border border-line bg-surface p-6 shadow-xl lg:mx-0 lg:ml-auto"
+        >
+
+            <div
+                class="flex items-start justify-between gap-4"
+            >
+
+                <div class="flex flex-col gap-1">
+
+                    <p
+                        class="text-xs font-semibold uppercase tracking-widest text-muted"
+                    >
+                        Nhiệm vụ
+                    </p>
+
+                    <p class="font-display text-lg font-bold">
+                        TF-2026-089
+                    </p>
+
+                </div>
+
+
+                <span
+                    class="rounded-pill bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700"
+                >
+                    Đang thực hiện
+                </span>
+
+            </div>
+
+
+            <dl
+                class="flex flex-col gap-3 border-t border-dashed border-line pt-5 text-sm"
+            >
+
+                <div class="flex justify-between gap-4">
+
+                    <dt class="text-muted">
+                        Người thực hiện
+                    </dt>
+
+                    <dd class="text-right font-medium">
+                        PHAN TRUNG NGUYEN
+                    </dd>
+
+                </div>
+
+
+                <div class="flex justify-between gap-4">
+
+                    <dt class="text-muted">
+                        Dự án
+                    </dt>
+
+                    <dd class="text-right font-medium">
+                        Thiết kế Website Q3
+                    </dd>
+
+                </div>
+
+
+                <div class="flex justify-between gap-4">
+
+                    <dt class="text-muted">
+                        Độ ưu tiên
+                    </dt>
+
+                    <dd class="font-medium">
+                        Cao
+                    </dd>
+
+                </div>
+
+
+                <div class="flex justify-between gap-4">
+
+                    <dt class="text-muted">
+                        Hạn chót
+                    </dt>
+
+                    <dd class="font-medium">
+                        10/08/2026
+                    </dd>
+
+                </div>
+
+            </dl>
+
+
+            <div
+                class="flex items-end justify-between gap-4 border-t border-dashed border-line pt-5"
+            >
+
+                <span class="text-sm text-muted">
+                    Tiến độ hoàn thành
+                </span>
+
+                <strong
+                    class="font-display text-2xl font-extrabold text-brand-600"
+                >
+                    75%
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TRUST -->
+
+<section
+    aria-label="Khách hàng sử dụng TeamFlow"
+    class="border-b border-line"
+>
+
+    <div
+        class="mx-auto flex w-full max-w-6xl flex-col gap-6 px-5 py-10"
+    >
+
+        <ul
+            class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-sm font-semibold text-muted sm:gap-x-12"
+        >
+
+            <li>NovaTech</li>
+            <li>VietDesign</li>
+            <li>NextWork</li>
+            <li>SmartTeam</li>
+            <li>DigitalHub</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section
+    aria-labelledby="tinh-nang-title"
+>
+
+    <div
+        class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-5 py-20 lg:py-24"
+    >
+
+        <div class="flex max-w-2xl flex-col gap-4">
+
+            <h2
+                id="tinh-nang-title"
+                class="font-display text-3xl font-bold sm:text-4xl"
+            >
+                Đúng ba việc mà đội ngũ nào cũng cần mỗi ngày
+            </h2>
+
+
+            <p class="text-muted">
+                Không có tính năng thừa.
+                Giao việc nhanh, nắm bắt tiến độ và kiểm soát hạn chót mượt mà.
+            </p>
+
+        </div>
+
+
+        <ul
+            class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
+        >
+
+            <li
+                class="flex flex-col gap-5 rounded-card border border-line bg-surface p-6"
+            >
+
+                <div
+                    class="grid h-12 w-12 place-items-center rounded-lg bg-brand-50 text-brand-600"
+                >
+
+                    <svg
+                        aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                        class="h-6 w-6 fill-none stroke-current"
+                        stroke-width="1.8"
+                    >
+
+                        <path
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            d="M12 6v12M6 12h12"
+                        />
+
+                    </svg>
+
+                </div>
+
+
+                <div class="flex flex-col gap-2">
+
+                    <h3 class="font-display text-lg font-bold">
+                        Giao việc và phân quyền
+                    </h3>
+
+
+                    <p class="text-muted">
+                        Tạo nhiệm vụ, giao cho cá nhân hoặc nhóm,
+                        đính kèm tài liệu và thiết lập hạn chót chỉ trong vài cú click.
+                    </p>
+
+                </div>
+
+            </li>
+
+
+            <li
+                class="flex flex-col gap-5 rounded-card border border-line bg-surface p-6"
+            >
+
+                <div
+                    class="grid h-12 w-12 place-items-center rounded-lg bg-brand-50 text-brand-600"
+                >
+
+                    <svg
+                        aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                        class="h-6 w-6 fill-none stroke-current"
+                        stroke-width="1.8"
+                    >
+
+                        <path
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            d="M5 6h14M5 12h14M5 18h14"
+                        />
+
+                    </svg>
+
+                </div>
+
+
+                <div class="flex flex-col gap-2">
+
+                    <h3 class="font-display text-lg font-bold">
+                        Bảng Kanban trực quan
+                    </h3>
+
+
+                    <p class="text-muted">
+                        Theo dõi toàn bộ trạng thái công việc từ
+                        Chưa bắt đầu, Đang làm cho đến Hoàn thành.
+                    </p>
+
+                </div>
+
+            </li>
+
+
+            <li
+                class="flex flex-col gap-5 rounded-card border border-line bg-surface p-6"
+            >
+
+                <div
+                    class="grid h-12 w-12 place-items-center rounded-lg bg-brand-50 text-brand-600"
+                >
+
+                    <svg
+                        aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                        class="h-6 w-6 fill-none stroke-current"
+                        stroke-width="1.8"
+                    >
+
+                        <circle
+                            cx="12"
+                            cy="12"
+                            r="8.5"
+                        />
+
+                        <path
+                            stroke-linecap="round"
+                            d="M12 7v5l3 2"
+                        />
+
+                    </svg>
+
+                </div>
+
+
+                <div class="flex flex-col gap-2">
+
+                    <h3 class="font-display text-lg font-bold">
+                        Quản lý thời gian &amp; Deadline
+                    </h3>
+
+
+                    <p class="text-muted">
+                        Hệ thống tự động nhắc nhở lịch hẹn,
+                        cảnh báo công việc quá hạn.
+                    </p>
+
+                </div>
+
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- HOW IT WORKS -->
+
+<section
+    aria-labelledby="cach-hoat-dong-title"
+    class="bg-surface"
+>
+
+    <div
+        class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-5 py-20 lg:py-24"
+    >
+
+        <div class="flex max-w-2xl flex-col gap-3">
+
+            <p
+                class="text-sm font-semibold uppercase tracking-widest text-brand-600"
+            >
+                Quy trình đơn giản
+            </p>
+
+
+            <h2
+                id="cach-hoat-dong-title"
+                class="font-display text-3xl font-bold sm:text-4xl"
+            >
+                Cách hoạt động
+            </h2>
+
+
+            <p class="text-muted">
+                Từ lúc tạo nhiệm vụ đến khi hoàn thành,
+                TeamFlow giúp đội ngũ kiểm soát công việc theo một quy trình rõ ràng.
+            </p>
+
+        </div>
+
+
+        <ol
+            class="grid gap-6 md:grid-cols-3"
+        >
+
+            <li
+                class="flex flex-col gap-6 rounded-card border border-line bg-white p-6"
+            >
+
+                <div
+                    class="flex items-center justify-between gap-4"
+                >
+
+                    <span
+                        class="font-display text-3xl font-extrabold text-brand-600"
+                    >
+                        01
+                    </span>
+
+
+                    <div
+                        class="grid h-10 w-10 place-items-center rounded-lg bg-brand-50 text-brand-600"
+                    >
+
+                        <svg
+                            aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 24 24"
+                            class="h-5 w-5 fill-none stroke-current"
+                            stroke-width="1.8"
+                        >
+
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                d="M12 5v14M5 12h14"
+                            />
+
+                        </svg>
+
+                    </div>
+
+                </div>
+
+
+                <div class="flex flex-col gap-2">
+
+                    <h3 class="font-display text-lg font-bold">
+                        Tạo và giao nhiệm vụ
+                    </h3>
+
+
+                    <p class="text-sm leading-6 text-muted">
+                        Tạo công việc, thêm người thực hiện,
+                        đặt deadline và cung cấp đầy đủ thông tin cần thiết.
+                    </p>
+
+                </div>
+
+            </li>
+
+
+            <li
+                class="flex flex-col gap-6 rounded-card border border-line bg-white p-6"
+            >
+
+                <div
+                    class="flex items-center justify-between gap-4"
+                >
+
+                    <span
+                        class="font-display text-3xl font-extrabold text-brand-600"
+                    >
+                        02
+                    </span>
+
+
+                    <div
+                        class="grid h-10 w-10 place-items-center rounded-lg bg-brand-50 text-brand-600"
+                    >
+
+                        <svg
+                            aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 24 24"
+                            class="h-5 w-5 fill-none stroke-current"
+                            stroke-width="1.8"
+                        >
+
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                d="M5 6h14M5 12h14M5 18h14"
+                            />
+
+                        </svg>
+
+                    </div>
+
+                </div>
+
+
+                <div class="flex flex-col gap-2">
+
+                    <h3 class="font-display text-lg font-bold">
+                        Theo dõi tiến độ
+                    </h3>
+
+
+                    <p class="text-sm leading-6 text-muted">
+                        Cập nhật trạng thái công việc trên bảng Kanban
+                        để cả đội luôn biết nhiệm vụ đang ở đâu.
+                    </p>
+
+                </div>
+
+            </li>
+
+
+            <li
+                class="flex flex-col gap-6 rounded-card border border-line bg-white p-6"
+            >
+
+                <div
+                    class="flex items-center justify-between gap-4"
+                >
+
+                    <span
+                        class="font-display text-3xl font-extrabold text-brand-600"
+                    >
+                        03
+                    </span>
+
+
+                    <div
+                        class="grid h-10 w-10 place-items-center rounded-lg bg-brand-50 text-brand-600"
+                    >
+
+                        <svg
+                            aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 24 24"
+                            class="h-5 w-5 fill-none stroke-current"
+                            stroke-width="1.8"
+                        >
+
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="8.5"
+                            />
+
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                d="m8.5 12 2.3 2.3 4.7-5"
+                            />
+
+                        </svg>
+
+                    </div>
+
+                </div>
+
+
+                <div class="flex flex-col gap-2">
+
+                    <h3 class="font-display text-lg font-bold">
+                        Hoàn thành và đánh giá
+                    </h3>
+
+
+                    <p class="text-sm leading-6 text-muted">
+                        Hoàn tất nhiệm vụ, kiểm tra kết quả và
+                        nhìn lại hiệu suất để đội ngũ làm việc tốt hơn.
+                    </p>
+
+                </div>
+
+            </li>
+
+        </ol>
+
+    </div>
+
+</section>
+
+
+<!-- STATISTICS -->
+
+<section
+    aria-labelledby="so-lieu-title"
+>
+
+    <div
+        class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-5 py-20 lg:py-24"
+    >
+
+        <h2
+            id="so-lieu-title"
+            class="font-display text-3xl font-bold sm:text-4xl"
+        >
+            TeamFlow giúp đội ngũ làm việc hiệu quả hơn
+        </h2>
+
+
+        <dl
+            class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-line"
+        >
+
+            <div
+                class="flex flex-col gap-2 lg:px-6 lg:first:pl-0"
+            >
+
+                <dd
+                    class="font-display text-4xl font-extrabold text-brand-600"
+                >
+                    500+
+                </dd>
+
+                <dt class="text-sm text-muted">
+                    Đội ngũ sử dụng
+                </dt>
+
+            </div>
+
+
+            <div
+                class="flex flex-col gap-2 lg:px-6"
+            >
+
+                <dd
+                    class="font-display text-4xl font-extrabold text-brand-600"
+                >
+                    10.000+
+                </dd>
+
+                <dt class="text-sm text-muted">
+                    Nhiệm vụ hoàn thành
+                </dt>
+
+            </div>
+
+
+            <div
+                class="flex flex-col gap-2 lg:px-6"
+            >
+
+                <dd
+                    class="font-display text-4xl font-extrabold text-brand-600"
+                >
+                    30%
+                </dd>
+
+                <dt class="text-sm text-muted">
+                    Thời gian tiết kiệm
+                </dt>
+
+            </div>
+
+
+            <div
+                class="flex flex-col gap-2 lg:px-6 lg:last:pr-0"
+            >
+
+                <dd
+                    class="font-display text-4xl font-extrabold text-brand-600"
+                >
+                    95%
+                </dd>
+
+                <dt class="text-sm text-muted">
+                    Mức độ hài lòng
+                </dt>
+
+            </div>
+
+        </dl>
+
+    </div>
+
+</section>
+
+
+<!-- TESTIMONIALS -->
+
+<section
+    aria-labelledby="cam-nhan-title"
+    class="bg-surface"
+>
+
+    <div
+        class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-5 py-20 lg:py-24"
+    >
+
+        <h2
+            id="cam-nhan-title"
+            class="font-display text-3xl font-bold sm:text-4xl"
+        >
+            Đội ngũ nói gì về TeamFlow?
+        </h2>
+
+
+        <ul
+            class="grid gap-6 md:grid-cols-3"
+        >
+
+            <li
+                class="flex h-full rounded-card border border-line bg-white p-6"
+            >
+
+                <figure class="flex h-full flex-col gap-6">
+
+                    <blockquote class="leading-7 text-ink">
+                        “TeamFlow giúp nhóm của chúng tôi biết chính xác
+                        ai đang làm gì và deadline nào cần ưu tiên.”
+                    </blockquote>
+
+
+                    <figcaption class="mt-auto flex flex-col gap-1">
+
+                        <cite class="not-italic font-semibold">
+                            Ngô Trí Dũng
+                        </cite>
+
+                        <p class="text-sm text-muted">
+                            Project Manager
+                        </p>
+
+                    </figcaption>
+
+                </figure>
+
+            </li>
+
+
+            <li
+                class="flex h-full rounded-card border border-line bg-white p-6"
+            >
+
+                <figure class="flex h-full flex-col gap-6">
+
+                    <blockquote class="leading-7 text-ink">
+                        “Giao diện đơn giản, dễ sử dụng và đặc biệt tiện
+                        khi theo dõi tiến độ của nhiều nhiệm vụ cùng lúc.”
+                    </blockquote>
+
+
+                    <figcaption class="mt-auto flex flex-col gap-1">
+
+                        <cite class="not-italic font-semibold">
+                            Trần Quốc Huy
+                        </cite>
+
+                        <p class="text-sm text-muted">
+                            Team Leader
+                        </p>
+
+                    </figcaption>
+
+                </figure>
+
+            </li>
+
+
+            <li
+                class="flex h-full rounded-card border border-line bg-white p-6"
+            >
+
+                <figure class="flex h-full flex-col gap-6">
+
+                    <blockquote class="leading-7 text-ink">
+                        “Từ khi sử dụng TeamFlow, việc quản lý công việc
+                        của nhóm trở nên rõ ràng và chủ động hơn.”
+                    </blockquote>
+
+
+                    <figcaption class="mt-auto flex flex-col gap-1">
+
+                        <cite class="not-italic font-semibold">
+                            Lê Hoàng Nam
+                        </cite>
+
+                        <p class="text-sm text-muted">
+                            Designer
+                        </p>
+
+                    </figcaption>
+
+                </figure>
+
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- PRICING -->
+
+<section
+    aria-labelledby="bang-gia-title"
+>
+
+    <div
+        class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-5 py-20 lg:py-24"
+    >
+
+        <div class="flex max-w-2xl flex-col gap-4">
+
+            <h2
+                id="bang-gia-title"
+                class="font-display text-3xl font-bold sm:text-4xl"
+            >
+                Chọn gói phù hợp với đội ngũ
+            </h2>
+
+
+            <p class="text-muted">
+                Bắt đầu miễn phí và nâng cấp khi đội ngũ của bạn phát triển.
+            </p>
+
+        </div>
+
+
+        <ul
+            class="grid items-stretch gap-6 md:grid-cols-3"
+        >
+
+            <li
+                class="flex h-full flex-col gap-6 rounded-card border border-line bg-surface p-6"
+            >
+
+                <div class="flex flex-col gap-3">
+
+                    <h3 class="font-display text-xl font-bold">
+                        Cá nhân
+                    </h3>
+
+
+                    <p class="font-display text-3xl font-extrabold">
+                        Miễn phí
+                    </p>
+
+                </div>
+
+
+                <ul class="grid gap-3 text-sm text-muted">
+
+                    <li>Quản lý nhiệm vụ cá nhân</li>
+                    <li>Kanban cơ bản</li>
+                    <li>Nhắc nhở deadline</li>
+
+                </ul>
+
+
+                <button
+                    type="button"
+                    class="btn btn-primary mt-auto"
+                >
+                    Bắt đầu ngay
+                </button>
+
+            </li>
+
+
+            <li
+                class="flex h-full flex-col gap-6 rounded-card border border-line bg-surface p-6 ring-2 ring-brand-600"
+            >
+
+                <div class="flex flex-col gap-3">
+
+                    <span
+                        class="w-fit rounded-pill bg-brand-600 px-3 py-1 text-xs font-semibold text-white"
+                    >
+                        Được chọn nhiều nhất
+                    </span>
+
+
+                    <h3 class="font-display text-xl font-bold">
+                        Đội nhóm
+                    </h3>
+
+
+                    <p class="font-display text-3xl font-extrabold">
+                        199.000đ / tháng
+                    </p>
+
+                </div>
+
+
+                <ul class="grid gap-3 text-sm text-muted">
+
+                    <li>Không giới hạn nhiệm vụ</li>
+                    <li>Phân quyền thành viên</li>
+                    <li>Theo dõi tiến độ nhóm</li>
+
+                </ul>
+
+
+                <button
+                    type="button"
+                    class="btn btn-primary mt-auto"
+                >
+                    Dùng thử 30 ngày
+                </button>
+
+            </li>
+
+
+            <li
+                class="flex h-full flex-col gap-6 rounded-card border border-line bg-surface p-6"
+            >
+
+                <div class="flex flex-col gap-3">
+
+                    <h3 class="font-display text-xl font-bold">
+                        Doanh nghiệp
+                    </h3>
+
+
+                    <p class="font-display text-3xl font-extrabold">
+                        Liên hệ
+                    </p>
+
+                </div>
+
+
+                <ul class="grid gap-3 text-sm text-muted">
+
+                    <li>Quản lý nhiều đội nhóm</li>
+                    <li>Báo cáo nâng cao</li>
+                    <li>Hỗ trợ riêng</li>
+
+                </ul>
+
+
+                <button
+                    type="button"
+                    class="btn btn-primary mt-auto"
+                >
+                    Liên hệ
+                </button>
+
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- FAQ -->
+
+<section
+    aria-labelledby="cau-hoi-title"
+    class="bg-surface"
+>
+
+    <div
+        class="mx-auto flex max-w-3xl flex-col gap-10 px-5 py-20 lg:py-24"
+    >
+
+        <h2
+            id="cau-hoi-title"
+            class="font-display text-3xl font-bold sm:text-4xl"
+        >
+            Những câu hỏi bạn thường quan tâm
+        </h2>
+
+
+        <div class="grid gap-4">
+
+            <details
+                class="rounded-card border border-line bg-white p-5"
+            >
+
+                <summary
+                    class="cursor-pointer font-medium text-ink"
+                >
+                    TeamFlow có phù hợp với đội nhóm nhỏ không?
+                </summary>
+
+
+                <p class="mt-3 text-sm leading-6 text-muted">
+                    Có. TeamFlow được thiết kế để các đội nhóm nhỏ
+                    có thể bắt đầu quản lý công việc một cách đơn giản.
+                </p>
+
+            </details>
+
+
+            <details
+                class="rounded-card border border-line bg-white p-5"
+            >
+
+                <summary
+                    class="cursor-pointer font-medium text-ink"
+                >
+                    Có thể dùng thử trước khi trả phí không?
+                </summary>
+
+
+                <p class="mt-3 text-sm leading-6 text-muted">
+                    Có. Bạn có thể dùng thử TeamFlow trong 30 ngày
+                    trước khi quyết định nâng cấp.
+                </p>
+
+            </details>
+
+
+            <details
+                class="rounded-card border border-line bg-white p-5"
+            >
+
+                <summary
+                    class="cursor-pointer font-medium text-ink"
+                >
+                    TeamFlow có hỗ trợ quản lý deadline không?
+                </summary>
+
+
+                <p class="mt-3 text-sm leading-6 text-muted">
+                    Có. TeamFlow hỗ trợ thiết lập hạn chót và
+                    nhắc nhở các công việc sắp đến hạn hoặc quá hạn.
+                </p>
+
+            </details>
+
+
+            <details
+                class="rounded-card border border-line bg-white p-5"
+            >
+
+                <summary
+                    class="cursor-pointer font-medium text-ink"
+                >
+                    Có thể quản lý nhiều thành viên không?
+                </summary>
+
+
+                <p class="mt-3 text-sm leading-6 text-muted">
+                    Có. Người quản lý có thể giao nhiệm vụ và
+                    phân quyền cho từng thành viên trong đội.
+                </p>
+
+            </details>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section
+    aria-labelledby="cta-title"
+    class="bg-brand-600 text-white"
+>
+
+    <div
+        class="mx-auto flex w-full max-w-6xl flex-col items-start justify-between gap-8 px-5 py-20 lg:flex-row lg:items-center lg:py-24"
+    >
+
+        <div class="flex max-w-2xl flex-col gap-4">
+
+            <h2
+                id="cta-title"
+                class="font-display text-3xl font-bold sm:text-4xl"
+            >
+                Bắt đầu quản lý công việc hiệu quả hơn
+            </h2>
+
+
+            <p class="text-white/80">
+                Bắt đầu sử dụng TeamFlow hôm nay và trải nghiệm
+                cách quản lý công việc rõ ràng, tập trung hơn.
+            </p>
+
+        </div>
+
+
+        <button
+            type="button"
+            class="btn bg-white text-brand-700 hover:bg-brand-50"
+        >
+            Dùng thử 30 ngày
+        </button>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div
+        class="mx-auto grid w-full max-w-6xl gap-10 px-5 py-16 sm:grid-cols-2 lg:grid-cols-4"
+    >
+
+        <div class="flex flex-col gap-4">
+
+            <div
                 class="font-display text-xl font-extrabold text-brand-600"
             >
                 TeamFlow
-            </a>
+            </div>
 
 
-            <ul
-                class="hidden items-center gap-8 text-sm font-medium lg:flex"
-            >
+            <p class="max-w-xs text-sm leading-6 text-muted">
+                Không gian quản lý công việc tập trung
+                cho đội ngũ hiện đại.
+            </p>
 
-                <li>
-                    <a
-                        href="#tinh-nang"
-                        class="hover:text-brand-600"
-                    >
-                        Tính năng
-                    </a>
-                </li>
+        </div>
 
-                <li>
-                    <a
-                        href="#cach-hoat-dong"
-                        class="hover:text-brand-600"
-                    >
-                        Cách hoạt động
-                    </a>
-                </li>
 
-                <li>
-                    <a
-                        href="#bang-gia"
-                        class="hover:text-brand-600"
-                    >
-                        Bảng giá
-                    </a>
-                </li>
+        <div class="flex flex-col gap-4">
 
-                <li>
-                    <a
-                        href="#cau-hoi"
-                        class="hover:text-brand-600"
-                    >
-                        Câu hỏi
-                    </a>
-                </li>
+            <h3 class="font-display font-bold">
+                Sản phẩm
+            </h3>
+
+
+            <ul class="grid gap-2 text-sm">
+
+                <li>Tính năng</li>
+
+                <li>Bảng giá</li>
 
             </ul>
 
+        </div>
 
-            <a
-                href="#cta"
-                class="btn btn-primary hidden lg:inline-flex"
+
+        <div class="flex flex-col gap-4">
+
+            <h3 class="font-display font-bold">
+                Hỗ trợ
+            </h3>
+
+
+            <ul class="grid gap-2 text-sm">
+
+                <li>Câu hỏi thường gặp</li>
+
+                <li>Dùng thử</li>
+
+            </ul>
+
+        </div>
+
+
+        <div class="flex flex-col gap-4">
+
+            <h3 class="font-display font-bold">
+                Địa chỉ
+            </h3>
+
+
+            <address
+                class="text-sm not-italic text-muted"
             >
-                Dùng thử 30 ngày
-            </a>
+                TP. Hồ Chí Minh, Việt Nam
+            </address>
 
-        </nav>
+        </div>
 
-    </header>
+    </div>
 
 
-    <main>
-
-        <!-- ==================== HERO ==================== -->
-
-        <section
-            aria-labelledby="hero-title"
-            class="border-b border-line"
-        >
-
-            <div
-                class="mx-auto grid w-full max-w-6xl gap-12 px-5 py-20 lg:grid-cols-2 lg:items-center lg:py-24"
-            >
-
-                <div class="flex flex-col gap-6">
-
-                    <p
-                        class="text-sm font-semibold uppercase tracking-widest text-brand-600"
-                    >
-                        Quản lý công việc thông minh
-                    </p>
-
-
-                    <h1
-                        id="hero-title"
-                        class="font-display text-4xl font-extrabold leading-[1.1] sm:text-5xl lg:text-6xl"
-                    >
-                        Giao việc rõ ràng.<br>
-                        Tiến độ trôi chảy.
-                    </h1>
-
-
-                    <p class="max-w-lg text-lg text-muted">
-                        TeamFlow thay thế bảng trắng và nhóm chat rời rạc
-                        bằng không gian quản lý công việc tập trung.
-                        Nắm bắt deadline và hiệu suất nhóm theo thời gian thực.
-                    </p>
-
-
-                    <div class="flex flex-wrap gap-3">
-
-                        <a
-                            href="#cta"
-                            class="btn btn-primary"
-                        >
-                            Dùng thử 30 ngày
-                        </a>
-
-
-                        <a
-                            href="#cach-hoat-dong"
-                            class="btn border border-line text-ink hover:bg-surface"
-                        >
-                            Xem cách hoạt động
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div
-                    class="mx-auto flex w-full max-w-sm flex-col gap-6 rounded-card border border-line bg-surface p-6 shadow-xl lg:mx-0 lg:ml-auto"
-                >
-
-                    <div
-                        class="flex items-start justify-between gap-4"
-                    >
-
-                        <div class="flex flex-col gap-1">
-
-                            <p
-                                class="text-xs font-semibold uppercase tracking-widest text-muted"
-                            >
-                                Nhiệm vụ
-                            </p>
-
-                            <p class="font-display text-lg font-bold">
-                                TF-2026-089
-                            </p>
-
-                        </div>
-
-
-                        <span
-                            class="rounded-pill bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700"
-                        >
-                            Đang thực hiện
-                        </span>
-
-                    </div>
-
-
-                    <dl
-                        class="flex flex-col gap-3 border-t border-dashed border-line pt-5 text-sm"
-                    >
-
-                        <div class="flex justify-between gap-4">
-
-                            <dt class="text-muted">
-                                Người thực hiện
-                            </dt>
-
-                            <dd class="text-right font-medium">
-                                PHAN TRUNG NGUYEN
-                            </dd>
-
-                        </div>
-
-
-                        <div class="flex justify-between gap-4">
-
-                            <dt class="text-muted">
-                                Dự án
-                            </dt>
-
-                            <dd class="text-right font-medium">
-                                Thiết kế Website Q3
-                            </dd>
-
-                        </div>
-
-
-                        <div class="flex justify-between gap-4">
-
-                            <dt class="text-muted">
-                                Độ ưu tiên
-                            </dt>
-
-                            <dd class="font-medium">
-                                Cao
-                            </dd>
-
-                        </div>
-
-
-                        <div class="flex justify-between gap-4">
-
-                            <dt class="text-muted">
-                                Hạn chót
-                            </dt>
-
-                            <dd class="font-medium">
-                                10/08/2026
-                            </dd>
-
-                        </div>
-
-                    </dl>
-
-
-                    <div
-                        class="flex items-end justify-between gap-4 border-t border-dashed border-line pt-5"
-                    >
-
-                        <span class="text-sm text-muted">
-                            Tiến độ hoàn thành
-                        </span>
-
-                        <strong
-                            class="font-display text-2xl font-extrabold text-brand-600"
-                        >
-                            75%
-                        </strong>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==================== TRUST ==================== -->
-
-        <section
-            aria-label="Khách hàng sử dụng TeamFlow"
-            class="border-b border-line"
-        >
-
-            <div
-                class="mx-auto flex w-full max-w-6xl flex-col gap-6 px-5 py-10"
-            >
-
-                <ul
-                    class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-sm font-semibold text-muted sm:gap-x-12"
-                >
-
-                    <li>NovaTech</li>
-                    <li>VietDesign</li>
-                    <li>NextWork</li>
-                    <li>SmartTeam</li>
-                    <li>DigitalHub</li>
-
-                </ul>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==================== FEATURES ==================== -->
-
-        <section
-            id="tinh-nang"
-            aria-labelledby="tinh-nang-title"
-        >
-
-            <div
-                class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-5 py-20 lg:py-24"
-            >
-
-                <div class="flex max-w-2xl flex-col gap-4">
-
-                    <h2
-                        id="tinh-nang-title"
-                        class="font-display text-3xl font-bold sm:text-4xl"
-                    >
-                        Đúng ba việc mà đội ngũ nào cũng cần mỗi ngày
-                    </h2>
-
-
-                    <p class="text-muted">
-                        Không có tính năng thừa.
-                        Giao việc nhanh, nắm bắt tiến độ và kiểm soát hạn chót mượt mà.
-                    </p>
-
-                </div>
-
-
-                <ul
-                    class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
-                >
-
-                    <li
-                        class="flex flex-col gap-5 rounded-card border border-line bg-surface p-6"
-                    >
-
-                        <div
-                            class="grid h-12 w-12 place-items-center rounded-lg bg-brand-50 text-brand-600"
-                        >
-
-                            <svg
-                                aria-hidden="true"
-                                xmlns="http://www.w3.org/2000/svg"
-                                viewBox="0 0 24 24"
-                                class="h-6 w-6 fill-none stroke-current"
-                                stroke-width="1.8"
-                            >
-
-                                <path
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    d="M12 6v12M6 12h12"
-                                />
-
-                            </svg>
-
-                        </div>
-
-
-                        <div class="flex flex-col gap-2">
-
-                            <h3 class="font-display text-lg font-bold">
-                                Giao việc và phân quyền
-                            </h3>
-
-
-                            <p class="text-muted">
-                                Tạo nhiệm vụ, giao cho cá nhân hoặc nhóm,
-                                đính kèm tài liệu và thiết lập hạn chót chỉ trong vài cú click.
-                            </p>
-
-                        </div>
-
-                    </li>
-
-
-                    <li
-                        class="flex flex-col gap-5 rounded-card border border-line bg-surface p-6"
-                    >
-
-                        <div
-                            class="grid h-12 w-12 place-items-center rounded-lg bg-brand-50 text-brand-600"
-                        >
-
-                            <svg
-                                aria-hidden="true"
-                                xmlns="http://www.w3.org/2000/svg"
-                                viewBox="0 0 24 24"
-                                class="h-6 w-6 fill-none stroke-current"
-                                stroke-width="1.8"
-                            >
-
-                                <path
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    d="M5 6h14M5 12h14M5 18h14"
-                                />
-
-                            </svg>
-
-                        </div>
-
-
-                        <div class="flex flex-col gap-2">
-
-                            <h3 class="font-display text-lg font-bold">
-                                Bảng Kanban trực quan
-                            </h3>
-
-
-                            <p class="text-muted">
-                                Theo dõi toàn bộ trạng thái công việc từ
-                                Chưa bắt đầu, Đang làm cho đến Hoàn thành.
-                            </p>
-
-                        </div>
-
-                    </li>
-
-
-                    <li
-                        class="flex flex-col gap-5 rounded-card border border-line bg-surface p-6"
-                    >
-
-                        <div
-                            class="grid h-12 w-12 place-items-center rounded-lg bg-brand-50 text-brand-600"
-                        >
-
-                            <svg
-                                aria-hidden="true"
-                                xmlns="http://www.w3.org/2000/svg"
-                                viewBox="0 0 24 24"
-                                class="h-6 w-6 fill-none stroke-current"
-                                stroke-width="1.8"
-                            >
-
-                                <circle
-                                    cx="12"
-                                    cy="12"
-                                    r="8.5"
-                                />
-
-                                <path
-                                    stroke-linecap="round"
-                                    d="M12 7v5l3 2"
-                                />
-
-                            </svg>
-
-                        </div>
-
-
-                        <div class="flex flex-col gap-2">
-
-                            <h3 class="font-display text-lg font-bold">
-                                Quản lý thời gian &amp; Deadline
-                            </h3>
-
-
-                            <p class="text-muted">
-                                Hệ thống tự động nhắc nhở lịch hẹn,
-                                cảnh báo công việc quá hạn.
-                            </p>
-
-                        </div>
-
-                    </li>
-
-                </ul>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==================== HOW IT WORKS ==================== -->
-
-        <section
-            id="cach-hoat-dong"
-            aria-labelledby="cach-hoat-dong-title"
-            class="bg-surface"
-        >
-
-            <div
-                class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-5 py-20 lg:py-24"
-            >
-
-                <div class="flex max-w-2xl flex-col gap-3">
-
-                    <p
-                        class="text-sm font-semibold uppercase tracking-widest text-brand-600"
-                    >
-                        Quy trình đơn giản
-                    </p>
-
-
-                    <h2
-                        id="cach-hoat-dong-title"
-                        class="font-display text-3xl font-bold sm:text-4xl"
-                    >
-                        Cách hoạt động
-                    </h2>
-
-
-                    <p class="text-muted">
-                        Từ lúc tạo nhiệm vụ đến khi hoàn thành,
-                        TeamFlow giúp đội ngũ kiểm soát công việc theo một quy trình rõ ràng.
-                    </p>
-
-                </div>
-
-
-                <ol
-                    class="grid gap-6 md:grid-cols-3"
-                >
-
-                    <li
-                        class="flex flex-col gap-6 rounded-card border border-line bg-white p-6"
-                    >
-
-                        <div
-                            class="flex items-center justify-between gap-4"
-                        >
-
-                            <span
-                                class="font-display text-3xl font-extrabold text-brand-600"
-                            >
-                                01
-                            </span>
-
-
-                            <div
-                                class="grid h-10 w-10 place-items-center rounded-lg bg-brand-50 text-brand-600"
-                            >
-
-                                <svg
-                                    aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    viewBox="0 0 24 24"
-                                    class="h-5 w-5 fill-none stroke-current"
-                                    stroke-width="1.8"
-                                >
-
-                                    <path
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                        d="M12 5v14M5 12h14"
-                                    />
-
-                                </svg>
-
-                            </div>
-
-                        </div>
-
-
-                        <div class="flex flex-col gap-2">
-
-                            <h3 class="font-display text-lg font-bold">
-                                Tạo và giao nhiệm vụ
-                            </h3>
-
-
-                            <p class="text-sm leading-6 text-muted">
-                                Tạo công việc, thêm người thực hiện,
-                                đặt deadline và cung cấp đầy đủ thông tin cần thiết.
-                            </p>
-
-                        </div>
-
-                    </li>
-
-
-                    <li
-                        class="flex flex-col gap-6 rounded-card border border-line bg-white p-6"
-                    >
-
-                        <div
-                            class="flex items-center justify-between gap-4"
-                        >
-
-                            <span
-                                class="font-display text-3xl font-extrabold text-brand-600"
-                            >
-                                02
-                            </span>
-
-
-                            <div
-                                class="grid h-10 w-10 place-items-center rounded-lg bg-brand-50 text-brand-600"
-                            >
-
-                                <svg
-                                    aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    viewBox="0 0 24 24"
-                                    class="h-5 w-5 fill-none stroke-current"
-                                    stroke-width="1.8"
-                                >
-
-                                    <path
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                        d="M5 6h14M5 12h14M5 18h14"
-                                    />
-
-                                </svg>
-
-                            </div>
-
-                        </div>
-
-
-                        <div class="flex flex-col gap-2">
-
-                            <h3 class="font-display text-lg font-bold">
-                                Theo dõi tiến độ
-                            </h3>
-
-
-                            <p class="text-sm leading-6 text-muted">
-                                Cập nhật trạng thái công việc trên bảng Kanban
-                                để cả đội luôn biết nhiệm vụ đang ở đâu.
-                            </p>
-
-                        </div>
-
-                    </li>
-
-
-                    <li
-                        class="flex flex-col gap-6 rounded-card border border-line bg-white p-6"
-                    >
-
-                        <div
-                            class="flex items-center justify-between gap-4"
-                        >
-
-                            <span
-                                class="font-display text-3xl font-extrabold text-brand-600"
-                            >
-                                03
-                            </span>
-
-
-                            <div
-                                class="grid h-10 w-10 place-items-center rounded-lg bg-brand-50 text-brand-600"
-                            >
-
-                                <svg
-                                    aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    viewBox="0 0 24 24"
-                                    class="h-5 w-5 fill-none stroke-current"
-                                    stroke-width="1.8"
-                                >
-
-                                    <circle
-                                        cx="12"
-                                        cy="12"
-                                        r="8.5"
-                                    />
-
-                                    <path
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                        d="m8.5 12 2.3 2.3 4.7-5"
-                                    />
-
-                                </svg>
-
-                            </div>
-
-                        </div>
-
-
-                        <div class="flex flex-col gap-2">
-
-                            <h3 class="font-display text-lg font-bold">
-                                Hoàn thành và đánh giá
-                            </h3>
-
-
-                            <p class="text-sm leading-6 text-muted">
-                                Hoàn tất nhiệm vụ, kiểm tra kết quả và
-                                nhìn lại hiệu suất để đội ngũ làm việc tốt hơn.
-                            </p>
-
-                        </div>
-
-                    </li>
-
-                </ol>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==================== STATISTICS ==================== -->
-
-        <section
-            aria-labelledby="so-lieu-title"
-        >
-
-            <div
-                class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-5 py-20 lg:py-24"
-            >
-
-                <h2
-                    id="so-lieu-title"
-                    class="font-display text-3xl font-bold sm:text-4xl"
-                >
-                    TeamFlow giúp đội ngũ làm việc hiệu quả hơn
-                </h2>
-
-
-                <dl
-                    class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-line"
-                >
-
-                    <div
-                        class="flex flex-col gap-2 lg:px-6 lg:first:pl-0"
-                    >
-
-                        <dd
-                            class="font-display text-4xl font-extrabold text-brand-600"
-                        >
-                            500+
-                        </dd>
-
-                        <dt class="text-sm text-muted">
-                            Đội ngũ sử dụng
-                        </dt>
-
-                    </div>
-
-
-                    <div
-                        class="flex flex-col gap-2 lg:px-6"
-                    >
-
-                        <dd
-                            class="font-display text-4xl font-extrabold text-brand-600"
-                        >
-                            10.000+
-                        </dd>
-
-                        <dt class="text-sm text-muted">
-                            Nhiệm vụ hoàn thành
-                        </dt>
-
-                    </div>
-
-
-                    <div
-                        class="flex flex-col gap-2 lg:px-6"
-                    >
-
-                        <dd
-                            class="font-display text-4xl font-extrabold text-brand-600"
-                        >
-                            30%
-                        </dd>
-
-                        <dt class="text-sm text-muted">
-                            Thời gian tiết kiệm
-                        </dt>
-
-                    </div>
-
-
-                    <div
-                        class="flex flex-col gap-2 lg:px-6 lg:last:pr-0"
-                    >
-
-                        <dd
-                            class="font-display text-4xl font-extrabold text-brand-600"
-                        >
-                            95%
-                        </dd>
-
-                        <dt class="text-sm text-muted">
-                            Mức độ hài lòng
-                        </dt>
-
-                    </div>
-
-                </dl>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==================== TESTIMONIALS ==================== -->
-
-        <section
-            aria-labelledby="cam-nhan-title"
-            class="bg-surface"
-        >
-
-            <div
-                class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-5 py-20 lg:py-24"
-            >
-
-                <h2
-                    id="cam-nhan-title"
-                    class="font-display text-3xl font-bold sm:text-4xl"
-                >
-                    Đội ngũ nói gì về TeamFlow?
-                </h2>
-
-
-                <ul
-                    class="grid gap-6 md:grid-cols-3"
-                >
-
-                    <li
-                        class="rounded-card border border-line bg-white p-6"
-                    >
-
-                        <figure class="flex flex-col gap-6">
-
-                            <blockquote class="leading-7 text-ink">
-                                “TeamFlow giúp nhóm của chúng tôi biết chính xác
-                                ai đang làm gì và deadline nào cần ưu tiên.”
-                            </blockquote>
-
-
-                            <figcaption class="flex flex-col gap-1">
-
-                                <cite class="not-italic font-semibold">
-                                    Ngô Trí Dũng
-                                </cite>
-
-                                <p class="text-sm text-muted">
-                                    Project Manager
-                                </p>
-
-                            </figcaption>
-
-                        </figure>
-
-                    </li>
-
-
-                    <li
-                        class="rounded-card border border-line bg-white p-6"
-                    >
-
-                        <figure class="flex flex-col gap-6">
-
-                            <blockquote class="leading-7 text-ink">
-                                “Giao diện đơn giản, dễ sử dụng và đặc biệt tiện
-                                khi theo dõi tiến độ của nhiều nhiệm vụ cùng lúc.”
-                            </blockquote>
-
-
-                            <figcaption class="flex flex-col gap-1">
-
-                                <cite class="not-italic font-semibold">
-                                    Trần Quốc Huy
-                                </cite>
-
-                                <p class="text-sm text-muted">
-                                    Team Leader
-                                </p>
-
-                            </figcaption>
-
-                        </figure>
-
-                    </li>
-
-
-                    <li
-                        class="rounded-card border border-line bg-white p-6"
-                    >
-
-                        <figure class="flex flex-col gap-6">
-
-                            <blockquote class="leading-7 text-ink">
-                                “Từ khi sử dụng TeamFlow, việc quản lý công việc
-                                của nhóm trở nên rõ ràng và chủ động hơn.”
-                            </blockquote>
-
-
-                            <figcaption class="flex flex-col gap-1">
-
-                                <cite class="not-italic font-semibold">
-                                    Lê Hoàng Nam
-                                </cite>
-
-                                <p class="text-sm text-muted">
-                                    Designer
-                                </p>
-
-                            </figcaption>
-
-                        </figure>
-
-                    </li>
-
-                </ul>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==================== PRICING ==================== -->
-
-        <section
-            id="bang-gia"
-            aria-labelledby="bang-gia-title"
-        >
-
-            <div
-                class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-5 py-20 lg:py-24"
-            >
-
-                <div class="flex max-w-2xl flex-col gap-4">
-
-                    <h2
-                        id="bang-gia-title"
-                        class="font-display text-3xl font-bold sm:text-4xl"
-                    >
-                        Chọn gói phù hợp với đội ngũ
-                    </h2>
-
-
-                    <p class="text-muted">
-                        Bắt đầu miễn phí và nâng cấp khi đội ngũ của bạn phát triển.
-                    </p>
-
-                </div>
-
-
-                <ul
-                    class="grid items-stretch gap-6 md:grid-cols-3"
-                >
-
-                    <li
-                        class="flex h-full flex-col gap-6 rounded-card border border-line bg-surface p-6"
-                    >
-
-                        <div class="flex flex-col gap-3">
-
-                            <h3 class="font-display text-xl font-bold">
-                                Cá nhân
-                            </h3>
-
-
-                            <p class="font-display text-3xl font-extrabold">
-                                Miễn phí
-                            </p>
-
-                        </div>
-
-
-                        <ul class="grid gap-3 text-sm text-muted">
-
-                            <li>Quản lý nhiệm vụ cá nhân</li>
-                            <li>Kanban cơ bản</li>
-                            <li>Nhắc nhở deadline</li>
-
-                        </ul>
-
-
-                        <a
-                            href="#cta"
-                            class="btn btn-primary mt-auto"
-                        >
-                            Bắt đầu ngay
-                        </a>
-
-                    </li>
-
-
-                    <li
-                        class="relative flex h-full flex-col gap-6 rounded-card border border-line bg-surface p-6 ring-2 ring-brand-600"
-                    >
-
-                        <span
-                            class="absolute right-5 top-5 rounded-pill bg-brand-600 px-3 py-1 text-xs font-semibold text-white"
-                        >
-                            Được chọn nhiều nhất
-                        </span>
-
-
-                        <div class="flex flex-col gap-3">
-
-                            <h3 class="font-display text-xl font-bold">
-                                Đội nhóm
-                            </h3>
-
-
-                            <p class="font-display text-3xl font-extrabold">
-                                199.000đ / tháng
-                            </p>
-
-                        </div>
-
-
-                        <ul class="grid gap-3 text-sm text-muted">
-
-                            <li>Không giới hạn nhiệm vụ</li>
-                            <li>Phân quyền thành viên</li>
-                            <li>Theo dõi tiến độ nhóm</li>
-
-                        </ul>
-
-
-                        <a
-                            href="#cta"
-                            class="btn btn-primary mt-auto"
-                        >
-                            Dùng thử 30 ngày
-                        </a>
-
-                    </li>
-
-
-                    <li
-                        class="flex h-full flex-col gap-6 rounded-card border border-line bg-surface p-6"
-                    >
-
-                        <div class="flex flex-col gap-3">
-
-                            <h3 class="font-display text-xl font-bold">
-                                Doanh nghiệp
-                            </h3>
-
-
-                            <p class="font-display text-3xl font-extrabold">
-                                Liên hệ
-                            </p>
-
-                        </div>
-
-
-                        <ul class="grid gap-3 text-sm text-muted">
-
-                            <li>Quản lý nhiều đội nhóm</li>
-                            <li>Báo cáo nâng cao</li>
-                            <li>Hỗ trợ riêng</li>
-
-                        </ul>
-
-
-                        <a
-                            href="#cta"
-                            class="btn btn-primary mt-auto"
-                        >
-                            Liên hệ
-                        </a>
-
-                    </li>
-
-                </ul>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==================== FAQ ==================== -->
-
-        <section
-            id="cau-hoi"
-            aria-labelledby="cau-hoi-title"
-            class="bg-surface"
-        >
-
-            <div
-                class="mx-auto flex max-w-3xl flex-col gap-10 px-5 py-20 lg:py-24"
-            >
-
-                <h2
-                    id="cau-hoi-title"
-                    class="font-display text-3xl font-bold sm:text-4xl"
-                >
-                    Những câu hỏi bạn thường quan tâm
-                </h2>
-
-
-                <div class="grid gap-4">
-
-                    <details
-                        class="rounded-card border border-line bg-white p-5"
-                    >
-
-                        <summary
-                            class="cursor-pointer font-medium text-ink"
-                        >
-                            TeamFlow có phù hợp với đội nhóm nhỏ không?
-                        </summary>
-
-
-                        <p class="mt-3 text-sm leading-6 text-muted">
-                            Có. TeamFlow được thiết kế để các đội nhóm nhỏ
-                            có thể bắt đầu quản lý công việc một cách đơn giản.
-                        </p>
-
-                    </details>
-
-
-                    <details
-                        class="rounded-card border border-line bg-white p-5"
-                    >
-
-                        <summary
-                            class="cursor-pointer font-medium text-ink"
-                        >
-                            Có thể dùng thử trước khi trả phí không?
-                        </summary>
-
-
-                        <p class="mt-3 text-sm leading-6 text-muted">
-                            Có. Bạn có thể dùng thử TeamFlow trong 30 ngày
-                            trước khi quyết định nâng cấp.
-                        </p>
-
-                    </details>
-
-
-                    <details
-                        class="rounded-card border border-line bg-white p-5"
-                    >
-
-                        <summary
-                            class="cursor-pointer font-medium text-ink"
-                        >
-                            TeamFlow có hỗ trợ quản lý deadline không?
-                        </summary>
-
-
-                        <p class="mt-3 text-sm leading-6 text-muted">
-                            Có. TeamFlow hỗ trợ thiết lập hạn chót và
-                            nhắc nhở các công việc sắp đến hạn hoặc quá hạn.
-                        </p>
-
-                    </details>
-
-
-                    <details
-                        class="rounded-card border border-line bg-white p-5"
-                    >
-
-                        <summary
-                            class="cursor-pointer font-medium text-ink"
-                        >
-                            Có thể quản lý nhiều thành viên không?
-                        </summary>
-
-
-                        <p class="mt-3 text-sm leading-6 text-muted">
-                            Có. Người quản lý có thể giao nhiệm vụ và
-                            phân quyền cho từng thành viên trong đội.
-                        </p>
-
-                    </details>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==================== CTA ==================== -->
-
-        <section
-            id="cta"
-            aria-labelledby="cta-title"
-            class="bg-brand-600 text-white"
-        >
-
-            <div
-                class="mx-auto flex w-full max-w-6xl flex-col items-start justify-between gap-8 px-5 py-20 lg:flex-row lg:items-center lg:py-24"
-            >
-
-                <div class="flex max-w-2xl flex-col gap-4">
-
-                    <h2
-                        id="cta-title"
-                        class="font-display text-3xl font-bold sm:text-4xl"
-                    >
-                        Bắt đầu quản lý công việc hiệu quả hơn
-                    </h2>
-
-
-                    <p class="text-white/80">
-                        Bắt đầu sử dụng TeamFlow hôm nay và trải nghiệm
-                        cách quản lý công việc rõ ràng, tập trung hơn.
-                    </p>
-
-                </div>
-
-
-                <a
-                    href="#top"
-                    class="btn bg-white text-brand-700 hover:bg-brand-50"
-                >
-                    Dùng thử 30 ngày
-                </a>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- ==================== FOOTER ==================== -->
-
-    <footer>
+    <div class="border-t border-line">
 
         <div
-            class="mx-auto grid w-full max-w-6xl gap-10 px-5 py-16 sm:grid-cols-2 lg:grid-cols-4"
+            class="mx-auto w-full max-w-6xl px-5 py-6"
         >
 
-            <div class="flex flex-col gap-4">
-
-                <a
-                    href="#top"
-                    class="font-display text-xl font-extrabold text-brand-600"
-                >
-                    TeamFlow
-                </a>
-
-
-                <p class="max-w-xs text-sm leading-6 text-muted">
-                    Không gian quản lý công việc tập trung
-                    cho đội ngũ hiện đại.
-                </p>
-
-            </div>
-
-
-            <nav
-                aria-labelledby="footer-product-title"
-                class="flex flex-col gap-4"
-            >
-
-                <h3
-                    id="footer-product-title"
-                    class="font-display font-bold"
-                >
-                    Sản phẩm
-                </h3>
-
-
-                <ul class="grid gap-2 text-sm">
-
-                    <li>
-                        <a
-                            href="#tinh-nang"
-                            class="hover:text-brand-600"
-                        >
-                            Tính năng
-                        </a>
-                    </li>
-
-
-                    <li>
-                        <a
-                            href="#bang-gia"
-                            class="hover:text-brand-600"
-                        >
-                            Bảng giá
-                        </a>
-                    </li>
-
-                </ul>
-
-            </nav>
-
-
-            <nav
-                aria-labelledby="footer-support-title"
-                class="flex flex-col gap-4"
-            >
-
-                <h3
-                    id="footer-support-title"
-                    class="font-display font-bold"
-                >
-                    Hỗ trợ
-                </h3>
-
-
-                <ul class="grid gap-2 text-sm">
-
-                    <li>
-                        <a
-                            href="#cau-hoi"
-                            class="hover:text-brand-600"
-                        >
-                            Câu hỏi thường gặp
-                        </a>
-                    </li>
-
-
-                    <li>
-                        <a
-                            href="#cta"
-                            class="hover:text-brand-600"
-                        >
-                            Dùng thử
-                        </a>
-                    </li>
-
-                </ul>
-
-            </nav>
-
-
-            <div class="flex flex-col gap-4">
-
-                <h3 class="font-display font-bold">
-                    Địa chỉ
-                </h3>
-
-
-                <address
-                    class="text-sm not-italic text-muted"
-                >
-                    TP. Hồ Chí Minh, Việt Nam
-                </address>
-
-            </div>
+            <p class="text-sm text-muted">
+               Phan Trung Nguyên. Bài thực hành môn Thiết kế Web.
+            </p>
 
         </div>
 
+    </div>
 
-        <div class="border-t border-line">
+</footer>
 
-            <div
-                class="mx-auto w-full max-w-6xl px-5 py-6"
-            >
-
-                <p class="text-sm text-muted">
-                    © 2026 TeamFlow. Bài thực hành môn Thiết kế Web.
-                </p>
-
-            </div>
-
-        </div>
-
-    </footer>
 
 </body>
 
 </html>
+```
