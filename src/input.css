@@ -28,12 +28,27 @@
     --radius-pill: 9999px;
 }
 
-@layer components {
-
-    .section {
-        @apply mx-auto w-full max-w-6xl px-5 py-20 lg:py-28;
+@layer base {
+    html {
+        font-family: var(--font-body);
     }
 
+    body {
+        @apply m-0 bg-surface text-ink;
+    }
+}
+
+@layer components {
+
+    /* SECTION
+       Figma: khoảng cách trên/dưới 96px
+       Tailwind: py-24 = 96px
+    */
+    .section {
+        @apply mx-auto w-full max-w-6xl px-5 py-24;
+    }
+
+    /* BUTTON */
     .btn {
         @apply inline-flex items-center justify-center gap-2 rounded-pill px-5 py-2.5 text-sm font-semibold transition-colors;
     }
@@ -43,6 +58,6 @@
     }
 
     .btn-secondary {
-        @apply border border-line text-ink hover:bg-surface;
+        @apply border border-line text-ink hover:bg-brand-50;
     }
 }
