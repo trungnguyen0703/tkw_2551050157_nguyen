@@ -2,7 +2,6 @@
 <html lang="vi">
 
 <head>
-
     <meta charset="UTF-8">
 
     <meta
@@ -21,7 +20,6 @@
     >
 
     <link rel="stylesheet" href="./dist/output.css">
-
 </head>
 
 
@@ -159,8 +157,6 @@
                 class="mx-auto grid w-full max-w-6xl items-center gap-12 px-5 py-16 lg:grid-cols-2 lg:gap-16 lg:py-24"
             >
 
-                <!-- HERO CONTENT -->
-
                 <div class="flex flex-col gap-6">
 
                     <p class="eyebrow">
@@ -211,9 +207,7 @@
 
                 <div class="card mx-auto w-full max-w-sm lg:mx-0 lg:ml-auto">
 
-                    <div
-                        class="flex items-start justify-between gap-4"
-                    >
+                    <div class="flex items-start justify-between gap-4">
 
                         <div class="flex flex-col gap-1">
 
@@ -319,7 +313,7 @@
 
 
         <!-- =========================
-             LOGO KHÁCH HÀNG
+             KHÁCH HÀNG
              ========================= -->
 
         <section
@@ -397,9 +391,9 @@
                 </div>
 
 
-                <!-- Mobile 1 cột
-                     sm 2 cột
-                     lg 3 cột -->
+                <!-- MOBILE 1 CỘT
+                     SM 2 CỘT
+                     LG 3 CỘT -->
 
                 <ul
                     class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
@@ -578,9 +572,9 @@
                 </div>
 
 
-                <!-- Mobile 1
-                     sm 2
-                     lg 4 -->
+                <!-- MOBILE 1
+                     SM 2
+                     LG 4 -->
 
                 <dl
                     class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4"
@@ -802,19 +796,13 @@
                 </div>
 
 
-                <!-- Mobile 1
-                     sm 2
-                     lg 3 -->
-
                 <ol
                     class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
                 >
 
                     <li class="card flex flex-col gap-6">
 
-                        <div
-                            class="flex items-center justify-between gap-4"
-                        >
+                        <div class="flex items-center justify-between gap-4">
 
                             <span
                                 class="font-display text-3xl font-extrabold text-brand-600"
@@ -847,9 +835,7 @@
 
                     <li class="card flex flex-col gap-6">
 
-                        <div
-                            class="flex items-center justify-between gap-4"
-                        >
+                        <div class="flex items-center justify-between gap-4">
 
                             <span
                                 class="font-display text-3xl font-extrabold text-brand-600"
@@ -882,9 +868,7 @@
 
                     <li class="card flex flex-col gap-6">
 
-                        <div
-                            class="flex items-center justify-between gap-4"
-                        >
+                        <div class="flex items-center justify-between gap-4">
 
                             <span
                                 class="font-display text-3xl font-extrabold text-brand-600"
@@ -953,9 +937,9 @@
                 </div>
 
 
-                <!-- Mobile 1
-                     sm 2
-                     lg 3 -->
+                <!-- =========================
+                     PRICING CARDS
+                     ========================= -->
 
                 <ul
                     class="grid grid-cols-1 items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-3"
@@ -978,9 +962,7 @@
                         </div>
 
 
-                        <ul
-                            class="grid gap-3 text-sm text-muted"
-                        >
+                        <ul class="grid gap-3 text-sm text-muted">
 
                             <li>Quản lý nhiệm vụ cá nhân</li>
                             <li>Kanban cơ bản</li>
@@ -1022,9 +1004,7 @@
                         </div>
 
 
-                        <ul
-                            class="grid gap-3 text-sm text-muted"
-                        >
+                        <ul class="grid gap-3 text-sm text-muted">
 
                             <li>Không giới hạn nhiệm vụ</li>
                             <li>Phân quyền thành viên</li>
@@ -1060,9 +1040,7 @@
                         </div>
 
 
-                        <ul
-                            class="grid gap-3 text-sm text-muted"
-                        >
+                        <ul class="grid gap-3 text-sm text-muted">
 
                             <li>Quản lý nhiều đội nhóm</li>
                             <li>Báo cáo nâng cao</li>
@@ -1081,6 +1059,203 @@
                     </li>
 
                 </ul>
+
+
+                <!-- =========================
+                     COMPARISON TABLE
+                     ========================= -->
+
+                <div class="flex flex-col gap-3">
+
+                    <div>
+                        <h3 class="font-display text-2xl font-bold">
+                            So sánh tính năng
+                        </h3>
+
+                        <p class="mt-2 text-sm text-muted lg:hidden">
+                            Vuốt ngang để xem hết bảng.
+                        </p>
+                    </div>
+
+
+                    <!-- MOBILE HORIZONTAL SCROLL -->
+
+                    <div class="w-full overflow-x-auto">
+
+                        <table
+                            class="min-w-[720px] w-full border-collapse text-left text-sm"
+                        >
+
+                            <caption class="sr-only">
+                                Bảng so sánh tính năng giữa các gói TeamFlow
+                            </caption>
+
+
+                            <thead>
+
+                                <tr class="border-b border-line">
+
+                                    <th
+                                        scope="col"
+                                        class="px-4 py-4 font-semibold"
+                                    >
+                                        Tính năng
+                                    </th>
+
+                                    <th
+                                        scope="col"
+                                        class="px-4 py-4 font-semibold"
+                                    >
+                                        Cá nhân
+                                    </th>
+
+                                    <th
+                                        scope="col"
+                                        class="px-4 py-4 font-semibold"
+                                    >
+                                        Đội nhóm
+                                    </th>
+
+                                    <th
+                                        scope="col"
+                                        class="px-4 py-4 font-semibold"
+                                    >
+                                        Doanh nghiệp
+                                    </th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody>
+
+                                <tr class="border-b border-line">
+
+                                    <th
+                                        scope="row"
+                                        class="px-4 py-4 font-medium"
+                                    >
+                                        Quản lý nhiệm vụ
+                                    </th>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Có
+                                    </td>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Có
+                                    </td>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Có
+                                    </td>
+
+                                </tr>
+
+
+                                <tr class="border-b border-line">
+
+                                    <th
+                                        scope="row"
+                                        class="px-4 py-4 font-medium"
+                                    >
+                                        Kanban
+                                    </th>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Cơ bản
+                                    </td>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Nâng cao
+                                    </td>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Nâng cao
+                                    </td>
+
+                                </tr>
+
+
+                                <tr class="border-b border-line">
+
+                                    <th
+                                        scope="row"
+                                        class="px-4 py-4 font-medium"
+                                    >
+                                        Phân quyền thành viên
+                                    </th>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Không
+                                    </td>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Có
+                                    </td>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Có
+                                    </td>
+
+                                </tr>
+
+
+                                <tr class="border-b border-line">
+
+                                    <th
+                                        scope="row"
+                                        class="px-4 py-4 font-medium"
+                                    >
+                                        Theo dõi tiến độ nhóm
+                                    </th>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Không
+                                    </td>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Có
+                                    </td>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Có
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <th
+                                        scope="row"
+                                        class="px-4 py-4 font-medium"
+                                    >
+                                        Báo cáo nâng cao
+                                    </th>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Không
+                                    </td>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Không
+                                    </td>
+
+                                    <td class="px-4 py-4 text-muted">
+                                        Có
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
 
             </div>
 
@@ -1119,9 +1294,7 @@
 
                     <details class="card">
 
-                        <summary
-                            class="cursor-pointer font-semibold"
-                        >
+                        <summary class="cursor-pointer font-semibold">
                             TeamFlow có phù hợp với đội nhóm nhỏ không?
                         </summary>
 
@@ -1135,9 +1308,7 @@
 
                     <details class="card">
 
-                        <summary
-                            class="cursor-pointer font-semibold"
-                        >
+                        <summary class="cursor-pointer font-semibold">
                             Có thể dùng thử trước khi trả phí không?
                         </summary>
 
@@ -1151,9 +1322,7 @@
 
                     <details class="card">
 
-                        <summary
-                            class="cursor-pointer font-semibold"
-                        >
+                        <summary class="cursor-pointer font-semibold">
                             TeamFlow có hỗ trợ quản lý deadline không?
                         </summary>
 
@@ -1167,9 +1336,7 @@
 
                     <details class="card">
 
-                        <summary
-                            class="cursor-pointer font-semibold"
-                        >
+                        <summary class="cursor-pointer font-semibold">
                             Có thể quản lý nhiều thành viên không?
                         </summary>
 
@@ -1239,9 +1406,9 @@
 
     <footer class="border-t border-line">
 
-        <!-- Mobile 1
-             sm 2
-             lg 4 -->
+        <!-- MOBILE 1
+             SM 2
+             LG 4 -->
 
         <div
             class="mx-auto grid w-full max-w-6xl gap-10 px-5 py-16 sm:grid-cols-2 lg:grid-cols-4"
@@ -1369,9 +1536,7 @@
         </div>
 
 
-        <div
-            class="border-t border-line"
-        >
+        <div class="border-t border-line">
 
             <div
                 class="mx-auto flex w-full max-w-6xl flex-col gap-3 px-5 py-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between"

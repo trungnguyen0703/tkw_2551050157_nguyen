@@ -24,14 +24,12 @@
     --color-line: #E2E8F0;
     --color-line-invert: #24403A;
 
-
     /* =========================
        FONT TOKENS
        ========================= */
 
     --font-display: "Inter", system-ui, sans-serif;
     --font-body: "Inter", system-ui, sans-serif;
-
 
     /* =========================
        RADIUS TOKENS
@@ -56,6 +54,10 @@
         background-color: var(--color-surface-dark);
         color: var(--color-ink-invert);
     }
+
+    .dark .border-line {
+        border-color: var(--color-line-invert);
+    }
 }
 
 
@@ -63,7 +65,6 @@
 
     /* =========================
        SECTION
-       Figma: khoảng cách trên/dưới 96px
        ========================= */
 
     .section {
@@ -98,6 +99,14 @@
 
     .btn-ghost {
         @apply border border-line text-ink hover:bg-surface;
+    }
+
+    .dark .btn-secondary {
+        @apply text-ink-invert;
+    }
+
+    .dark .btn-ghost {
+        @apply text-ink-invert;
     }
 
 
@@ -162,5 +171,9 @@
 
     .field-error {
         @apply mt-1.5 text-xs text-red-600;
+    }
+
+    .dark .field-error {
+        @apply text-red-400;
     }
 }
