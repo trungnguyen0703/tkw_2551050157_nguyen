@@ -3,7 +3,9 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-    /* COLOR TOKENS */
+    /* =========================
+       COLOR TOKENS
+       ========================= */
 
     --color-brand-50: #F0F9FF;
     --color-brand-600: #0284C7;
@@ -12,23 +14,36 @@
     --color-accent-500: #10B981;
 
     --color-ink: #0F172A;
+    --color-ink-invert: #EAF2EE;
+
     --color-muted: #64748B;
 
     --color-surface: #FFFFFF;
-    --color-line: #E2E8F0;
+    --color-surface-dark: #0E1C19;
 
-    /* FONT TOKENS */
+    --color-line: #E2E8F0;
+    --color-line-invert: #24403A;
+
+
+    /* =========================
+       FONT TOKENS
+       ========================= */
 
     --font-display: "Inter", system-ui, sans-serif;
     --font-body: "Inter", system-ui, sans-serif;
 
-    /* RADIUS TOKENS */
+
+    /* =========================
+       RADIUS TOKENS
+       ========================= */
 
     --radius-card: 0.75rem;
     --radius-pill: 9999px;
 }
 
+
 @layer base {
+
     html {
         font-family: var(--font-body);
     }
@@ -36,19 +51,39 @@
     body {
         @apply m-0 bg-surface text-ink;
     }
+
+    .dark body {
+        background-color: var(--color-surface-dark);
+        color: var(--color-ink-invert);
+    }
 }
+
 
 @layer components {
 
-    /* SECTION
+    /* =========================
+       SECTION
        Figma: khoảng cách trên/dưới 96px
-       Tailwind: py-24 = 96px
-    */
+       ========================= */
+
     .section {
         @apply mx-auto w-full max-w-6xl px-5 py-24;
     }
 
-    /* BUTTON */
+
+    /* =========================
+       EYEBROW
+       ========================= */
+
+    .eyebrow {
+        @apply text-sm font-semibold uppercase tracking-widest text-brand-600;
+    }
+
+
+    /* =========================
+       BUTTON
+       ========================= */
+
     .btn {
         @apply inline-flex items-center justify-center gap-2 rounded-pill px-5 py-2.5 text-sm font-semibold transition-colors;
     }
@@ -59,5 +94,73 @@
 
     .btn-secondary {
         @apply border border-line text-ink hover:bg-brand-50;
+    }
+
+    .btn-ghost {
+        @apply border border-line text-ink hover:bg-surface;
+    }
+
+
+    /* =========================
+       CARD
+       ========================= */
+
+    .card {
+        @apply rounded-card border border-line bg-surface p-6;
+    }
+
+    .dark .card {
+        background-color: var(--color-surface-dark);
+        border-color: var(--color-line-invert);
+    }
+
+
+    /* =========================
+       BADGE
+       ========================= */
+
+    .badge {
+        @apply w-fit rounded-pill bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700;
+    }
+
+
+    /* =========================
+       FORM LABEL
+       ========================= */
+
+    .field-label {
+        @apply block text-sm font-semibold text-ink;
+    }
+
+    .dark .field-label {
+        color: var(--color-ink-invert);
+    }
+
+
+    /* =========================
+       FORM INPUT
+       ========================= */
+
+    .field-input {
+        @apply w-full rounded-card border border-line bg-surface px-4 py-3 text-sm text-ink outline-none transition-colors;
+    }
+
+    .field-input:focus {
+        @apply border-brand-600 ring-2 ring-brand-600/20;
+    }
+
+    .dark .field-input {
+        background-color: var(--color-surface-dark);
+        border-color: var(--color-line-invert);
+        color: var(--color-ink-invert);
+    }
+
+
+    /* =========================
+       FORM ERROR
+       ========================= */
+
+    .field-error {
+        @apply mt-1.5 text-xs text-red-600;
     }
 }
