@@ -13,16 +13,17 @@
 
     --color-accent-500: #10B981;
 
-    --color-ink: #0F172A;
-    --color-ink-invert: #EAF2EE;
+    --color-ink: #12211d;
+    --color-ink-invert: #eaf2ee;
 
     --color-muted: #64748B;
 
-    --color-surface: #FFFFFF;
-    --color-surface-dark: #0E1C19;
+    --color-surface: #ffffff;
+    --color-surface-dark: #0e1c19;
 
-    --color-line: #E2E8F0;
-    --color-line-invert: #24403A;
+    --color-line: #dfe6e2;
+    --color-line-invert: #24403a;
+
 
     /* =========================
        FONT TOKENS
@@ -30,6 +31,7 @@
 
     --font-display: "Inter", system-ui, sans-serif;
     --font-body: "Inter", system-ui, sans-serif;
+
 
     /* =========================
        RADIUS TOKENS
@@ -53,10 +55,6 @@
     .dark body {
         background-color: var(--color-surface-dark);
         color: var(--color-ink-invert);
-    }
-
-    .dark .border-line {
-        border-color: var(--color-line-invert);
     }
 }
 
@@ -97,18 +95,6 @@
         @apply border border-line text-ink hover:bg-brand-50;
     }
 
-    .btn-ghost {
-        @apply border border-line text-ink hover:bg-surface;
-    }
-
-    .dark .btn-secondary {
-        @apply text-ink-invert;
-    }
-
-    .dark .btn-ghost {
-        @apply text-ink-invert;
-    }
-
 
     /* =========================
        CARD
@@ -119,8 +105,7 @@
     }
 
     .dark .card {
-        background-color: var(--color-surface-dark);
-        border-color: var(--color-line-invert);
+        @apply border-line-invert bg-surface-dark;
     }
 
 
@@ -159,8 +144,7 @@
     }
 
     .dark .field-input {
-        background-color: var(--color-surface-dark);
-        border-color: var(--color-line-invert);
+        @apply border-line-invert bg-surface-dark;
         color: var(--color-ink-invert);
     }
 
@@ -171,9 +155,5 @@
 
     .field-error {
         @apply mt-1.5 text-xs text-red-600;
-    }
-
-    .dark .field-error {
-        @apply text-red-400;
     }
 }
