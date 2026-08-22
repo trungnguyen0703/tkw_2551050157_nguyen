@@ -149,3 +149,13 @@ URL website:
 Repository:
 
 > https://github.com/trungnguyen0703/tkw_2551050157_nguyen
+## Buổi 4
+
+Hoàn thiện các chức năng JavaScript gồm:
+- Menu điều hướng
+- Chế độ sáng/tối
+- FAQ mở/đóng
+- Chuyển đổi bảng giá tháng/năm
+- Slider cảm nhận
+- Hiệu ứng reveal
+- Nút lên đầu trang
