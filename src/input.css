@@ -3,85 +3,59 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-    /* =========================
-       COLOR TOKENS
-       ========================= */
-
     --color-brand-50: #F0F9FF;
     --color-brand-600: #0284C7;
     --color-brand-700: #0369A1;
-
     --color-accent-500: #10B981;
-
     --color-ink: #12211d;
     --color-ink-invert: #eaf2ee;
-
     --color-muted: #64748B;
-
     --color-surface: #ffffff;
     --color-surface-dark: #0e1c19;
-
     --color-line: #dfe6e2;
     --color-line-invert: #24403a;
-
-
-    /* =========================
-       FONT TOKENS
-       ========================= */
-
     --font-display: "Inter", system-ui, sans-serif;
     --font-body: "Inter", system-ui, sans-serif;
-
-
-    /* =========================
-       RADIUS TOKENS
-       ========================= */
-
     --radius-card: 0.75rem;
     --radius-pill: 9999px;
 }
 
-
 @layer base {
-
     html {
         font-family: var(--font-body);
     }
 
     body {
         @apply m-0 bg-surface text-ink;
+        overflow-x: hidden;
     }
 
     .dark body {
         background-color: var(--color-surface-dark);
         color: var(--color-ink-invert);
     }
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    img,
+    svg,
+    video {
+        max-width: 100%;
+    }
 }
 
-
 @layer components {
-
-    /* =========================
-       SECTION
-       ========================= */
-
     .section {
         @apply mx-auto w-full max-w-6xl px-5 py-24;
     }
 
-
-    /* =========================
-       EYEBROW
-       ========================= */
-
     .eyebrow {
         @apply text-sm font-semibold uppercase tracking-widest text-brand-600;
     }
-
-
-    /* =========================
-       BUTTON
-       ========================= */
 
     .btn {
         @apply inline-flex items-center justify-center gap-2 rounded-pill px-5 py-2.5 text-sm font-semibold transition-colors;
@@ -95,11 +69,6 @@
         @apply border border-line text-ink hover:bg-brand-50;
     }
 
-
-    /* =========================
-       CARD
-       ========================= */
-
     .card {
         @apply rounded-card border border-line bg-surface p-6;
     }
@@ -108,19 +77,9 @@
         @apply border-line-invert bg-surface-dark;
     }
 
-
-    /* =========================
-       BADGE
-       ========================= */
-
     .badge {
         @apply w-fit rounded-pill bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700;
     }
-
-
-    /* =========================
-       FORM LABEL
-       ========================= */
 
     .field-label {
         @apply block text-sm font-semibold text-ink;
@@ -129,11 +88,6 @@
     .dark .field-label {
         color: var(--color-ink-invert);
     }
-
-
-    /* =========================
-       FORM INPUT
-       ========================= */
 
     .field-input {
         @apply w-full rounded-card border border-line bg-surface px-4 py-3 text-sm text-ink outline-none transition-colors;
@@ -148,12 +102,62 @@
         color: var(--color-ink-invert);
     }
 
-
-    /* =========================
-       FORM ERROR
-       ========================= */
-
     .field-error {
         @apply mt-1.5 text-xs text-red-600;
+    }
+
+    [data-reveal] {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity 500ms ease, transform 500ms ease;
+    }
+
+    [data-reveal].is-visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    #nut-len-dau {
+        position: fixed;
+        right: 16px;
+        bottom: 16px;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        display: none;
+        place-items: center;
+        border: 1px solid var(--color-line);
+        border-radius: 9999px;
+        background: var(--color-surface);
+        color: var(--color-ink);
+        box-shadow: 0 4px 12px rgb(0 0 0 / 12%);
+        z-index: 50;
+        cursor: pointer;
+    }
+
+    #nut-len-dau.is-visible {
+        display: grid;
+    }
+
+    #nut-len-dau svg {
+        width: 20px !important;
+        height: 20px !important;
+        max-width: 20px !important;
+        max-height: 20px !important;
+        display: block;
+    }
+
+    .dark #nut-len-dau {
+        border-color: var(--color-line-invert);
+        background: var(--color-surface-dark);
+        color: var(--color-ink-invert);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    [data-reveal] {
+        opacity: 1;
+        transform: none;
+        transition: none;
     }
 }
