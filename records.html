@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dữ liệu - TeamFlow</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="./dist/output.css">
+
+    <script>
+        const savedTheme = localStorage.getItem("theme");
+
+        const darkMode = savedTheme
+            ? savedTheme === "dark"
+            : window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+        document.documentElement.classList.toggle("dark", darkMode);
+    </script>
+</head>
+
+<body class="min-h-screen bg-white text-ink dark:bg-ink dark:text-white">
+
+    <!-- =========================
+         HEADER
+         ========================= -->
+    <header class="border-b border-line">
+
+        <nav
+            class="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 py-5"
+            aria-label="Điều hướng chính"
+        >
+
+            <a
+                href="./index.html"
+                class="font-display text-xl font-extrabold text-brand-600"
+            >
+                TeamFlow
+            </a>
+
+            <div class="flex items-center gap-2">
+
+                <a
+                    href="./index.html"
+                    class="btn btn-secondary"
+                >
+                    Trang chủ
+                </a>
+
+                <button
+                    id="theme-toggle"
+                    type="button"
+                    class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-line"
+                    aria-label="Chuyển đổi giao diện"
+                >
+                    ◐
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         MAIN
+         ========================= -->
+    <main
+        id="main"
+        class="mx-auto w-full max-w-6xl px-5 py-12"
+    >
+
+        <!-- Page heading -->
+        <div class="mb-8 flex flex-col gap-3">
+
+            <p class="eyebrow">
+                Buổi 5
+            </p>
+
+            <h1 class="font-display text-3xl font-extrabold sm:text-4xl">
+                Danh sách dữ liệu
+            </h1>
+
+            <p class="text-muted">
+                Dữ liệu được tải từ
+                <code>data/records.json</code>.
+            </p>
+
+        </div>
+
+
+        <!-- =========================
+             LOADING STATE
+             ========================= -->
+        <div
+            id="loading-state"
+            class="rounded-xl border border-line p-8 text-center"
+        >
+
+            <p class="font-semibold">
+                Đang tải dữ liệu...
+            </p>
+
+        </div>
+
+
+        <!-- =========================
+             ERROR STATE
+             ========================= -->
+        <div
+            id="error-state"
+            class="hidden rounded-xl border border-red-500 p-8 text-center"
+            role="alert"
+        >
+
+            <p class="font-semibold">
+                Không thể tải dữ liệu.
+            </p>
+
+            <p
+                id="error-message"
+                class="mt-2 text-sm text-muted"
+            ></p>
+
+        </div>
+
+
+        <!-- =========================
+             EMPTY STATE
+             ========================= -->
+        <div
+            id="empty-state"
+            class="hidden rounded-xl border border-line p-8 text-center"
+        >
+
+            <p class="font-semibold">
+                Không có dữ liệu phù hợp.
+            </p>
+
+            <p class="mt-2 text-sm text-muted">
+                Hãy thử thay đổi từ khóa hoặc bộ lọc.
+            </p>
+
+        </div>
+
+
+        <!-- =========================
+             DATA STATE
+             ========================= -->
+        <section
+            id="data-state"
+            class="hidden"
+            aria-labelledby="records-title"
+        >
+
+            <!-- Section title -->
+            <div class="mb-8">
+
+                <h2
+                    id="records-title"
+                    class="font-display text-2xl font-bold"
+                >
+                    Danh sách records
+                </h2>
+
+                <p
+                    id="record-count"
+                    class="mt-1 text-sm text-muted"
+                ></p>
+
+                <div class="mt-4 flex flex-wrap gap-2">
+                    <button
+                        id="restore-records"
+                        type="button"
+                        class="btn btn-secondary"
+                    >
+                        Khôi phục dữ liệu mẫu
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 SEARCH / FILTER / SORT
+                 ========================= -->
+            <div
+                class="mb-8 grid gap-4 rounded-xl border border-line p-5 md:grid-cols-2 lg:grid-cols-4"
+            >
+
+                <!-- Search -->
+                <div class="flex flex-col gap-2">
+
+                    <label
+                        for="search-input"
+                        class="text-sm font-semibold"
+                    >
+                        Tìm trader
+                    </label>
+
+                    <input
+                        id="search-input"
+                        type="search"
+                        placeholder="Nhập tên trader..."
+                        autocomplete="off"
+                        class="rounded-lg border border-line bg-transparent px-4 py-3 outline-none focus:border-brand-600"
+                    >
+
+                </div>
+
+
+                <!-- Category -->
+                <div class="flex flex-col gap-2">
+
+                    <label
+                        for="category-filter"
+                        class="text-sm font-semibold"
+                    >
+                        Danh mục
+                    </label>
+
+                    <select
+                        id="category-filter"
+                        class="rounded-lg border border-line bg-white px-4 py-3 outline-none focus:border-brand-600 dark:bg-ink"
+                    >
+
+                        <option value="all">
+                            Tất cả danh mục
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Status -->
+                <div class="flex flex-col gap-2">
+
+                    <label
+                        for="status-filter"
+                        class="text-sm font-semibold"
+                    >
+                        Trạng thái
+                    </label>
+
+                    <select
+                        id="status-filter"
+                        class="rounded-lg border border-line bg-white px-4 py-3 outline-none focus:border-brand-600 dark:bg-ink"
+                    >
+
+                        <option value="all">
+                            Tất cả trạng thái
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Sort -->
+                <div class="flex flex-col gap-2">
+
+                    <label
+                        for="sort-select"
+                        class="text-sm font-semibold"
+                    >
+                        Sắp xếp
+                    </label>
+
+                    <select
+                        id="sort-select"
+                        class="rounded-lg border border-line bg-white px-4 py-3 outline-none focus:border-brand-600 dark:bg-ink"
+                    >
+
+                        <option value="date-desc">
+                            Ngày mới nhất
+                        </option>
+
+                        <option value="date-asc">
+                            Ngày cũ nhất
+                        </option>
+
+                        <option value="amount-desc">
+                            Số tiền cao → thấp
+                        </option>
+
+                        <option value="amount-asc">
+                            Số tiền thấp → cao
+                        </option>
+
+                        <option value="weight-desc">
+                            Khối lượng cao → thấp
+                        </option>
+
+                        <option value="weight-asc">
+                            Khối lượng thấp → cao
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 ADD RECORD FORM
+                 ========================= -->
+            <div class="mb-8 rounded-xl border border-line p-5">
+
+                <div class="mb-5">
+
+                    <h3 class="font-display text-xl font-bold">
+                        Thêm bản ghi
+                    </h3>
+
+                    <p class="mt-1 text-sm text-muted">
+                        Nhập thông tin để thêm một record mới.
+                    </p>
+
+                </div>
+
+
+                <form
+                    id="record-form"
+                    class="grid gap-4 md:grid-cols-2 lg:grid-cols-3"
+                >
+
+                    <!-- Trader -->
+                    <div class="flex flex-col gap-2">
+
+                        <label
+                            for="trader-input"
+                            class="text-sm font-semibold"
+                        >
+                            Trader
+                        </label>
+
+                        <input
+                            id="trader-input"
+                            name="trader"
+                            type="text"
+                            required
+                            placeholder="Tên trader"
+                            class="rounded-lg border border-line bg-transparent px-4 py-3 outline-none focus:border-brand-600"
+                        >
+
+                    </div>
+
+
+                    <!-- Category -->
+                    <div class="flex flex-col gap-2">
+
+                        <label
+                            for="category-input"
+                            class="text-sm font-semibold"
+                        >
+                            Category
+                        </label>
+
+                        <input
+                            id="category-input"
+                            name="category"
+                            type="text"
+                            required
+                            placeholder="Danh mục"
+                            class="rounded-lg border border-line bg-transparent px-4 py-3 outline-none focus:border-brand-600"
+                        >
+
+                    </div>
+
+
+                    <!-- Status -->
+                    <div class="flex flex-col gap-2">
+
+                        <label
+                            for="status-input"
+                            class="text-sm font-semibold"
+                        >
+                            Status
+                        </label>
+
+                        <select
+                            id="status-input"
+                            name="status"
+                            required
+                            class="rounded-lg border border-line bg-white px-4 py-3 outline-none focus:border-brand-600 dark:bg-ink"
+                        >
+
+                            <option value="completed">
+                                completed
+                            </option>
+
+                            <option value="processing">
+                                processing
+                            </option>
+
+                            <option value="pending">
+                                pending
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Weight -->
+                    <div class="flex flex-col gap-2">
+
+                        <label
+                            for="weight-input"
+                            class="text-sm font-semibold"
+                        >
+                            Weight
+                        </label>
+
+                        <input
+                            id="weight-input"
+                            name="weight"
+                            type="number"
+                            min="0"
+                            required
+                            placeholder="Khối lượng"
+                            class="rounded-lg border border-line bg-transparent px-4 py-3 outline-none focus:border-brand-600"
+                        >
+
+                    </div>
+
+
+                    <!-- Amount -->
+                    <div class="flex flex-col gap-2">
+
+                        <label
+                            for="amount-input"
+                            class="text-sm font-semibold"
+                        >
+                            Amount
+                        </label>
+
+                        <input
+                            id="amount-input"
+                            name="amount"
+                            type="number"
+                            min="0"
+                            required
+                            placeholder="Số tiền"
+                            class="rounded-lg border border-line bg-transparent px-4 py-3 outline-none focus:border-brand-600"
+                        >
+
+                    </div>
+
+
+                    <!-- Date -->
+                    <div class="flex flex-col gap-2">
+
+                        <label
+                            for="date-input"
+                            class="text-sm font-semibold"
+                        >
+                            Date
+                        </label>
+
+                        <input
+                            id="date-input"
+                            name="date"
+                            type="date"
+                            required
+                            class="rounded-lg border border-line bg-transparent px-4 py-3 outline-none focus:border-brand-600"
+                        >
+
+                    </div>
+
+
+                    <!-- Submit -->
+                    <div class="md:col-span-2 lg:col-span-3">
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary"
+                        >
+                            Thêm bản ghi
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- =========================
+                 RECORD TABLE
+                 ========================= -->
+            <div
+                class="overflow-x-auto rounded-xl border border-line"
+            >
+
+                <table
+                    class="min-w-[1050px] w-full border-collapse text-left text-sm"
+                >
+
+                    <thead>
+
+                        <tr class="border-b border-line">
+
+                            <th
+                                scope="col"
+                                class="px-4 py-4"
+                            >
+                                ID
+                            </th>
+
+                            <th
+                                scope="col"
+                                class="px-4 py-4"
+                            >
+                                Trader
+                            </th>
+
+                            <th
+                                scope="col"
+                                class="px-4 py-4"
+                            >
+                                Category
+                            </th>
+
+                            <th
+                                scope="col"
+                                class="px-4 py-4"
+                            >
+                                Status
+                            </th>
+
+                            <th
+                                scope="col"
+                                class="px-4 py-4"
+                            >
+                                Weight
+                            </th>
+
+                            <th
+                                scope="col"
+                                class="px-4 py-4"
+                            >
+                                Amount
+                            </th>
+
+                            <th
+                                scope="col"
+                                class="px-4 py-4"
+                            >
+                                Date
+                            </th>
+
+                            <th
+                                scope="col"
+                                class="px-4 py-4"
+                            >
+                                Thao tác
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="records-body"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             TABLE ROW TEMPLATE
+             ========================= -->
+        <template id="row-template">
+
+            <tr class="border-b border-line">
+
+                <td
+                    data-cell="id"
+                    class="px-4 py-4"
+                ></td>
+
+                <td
+                    data-cell="trader"
+                    class="px-4 py-4"
+                ></td>
+
+                <td
+                    data-cell="category"
+                    class="px-4 py-4"
+                ></td>
+
+                <td
+                    data-cell="status"
+                    class="px-4 py-4"
+                ></td>
+
+                <td
+                    data-cell="weight"
+                    class="px-4 py-4"
+                ></td>
+
+                <td
+                    data-cell="amount"
+                    class="px-4 py-4"
+                ></td>
+
+                <td
+                    data-cell="date"
+                    class="px-4 py-4"
+                ></td>
+
+                <td class="px-4 py-4">
+
+                    <button
+                        type="button"
+                        data-delete
+                        class="rounded-lg border border-red-500 px-3 py-2 text-sm font-semibold hover:bg-red-50"
+                    >
+                        Xóa
+                    </button>
+
+                </td>
+
+            </tr>
+
+        </template>
+
+    </main>
+
+
+    <!-- JS -->
+    <script
+        type="module"
+        src="./js/records.js"
+    ></script>
+
+</body>
+
+</html>
